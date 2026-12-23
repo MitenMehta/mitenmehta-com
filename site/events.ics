@@ -1,0 +1,1811 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Miten Mehta//Events Calendar 2026-27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Miten Mehta — Global AI Events Calendar 2026–27
+BEGIN:VEVENT
+UID:inversion-fall-summit@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261119
+SUMMARY:Inversion Fall Summit
+LOCATION:Four Seasons\, Austin
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-gtc-washington-d-c-2026@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261204
+SUMMARY:NVIDIA GTC Washington\, D.C. 2026
+LOCATION:Ronald Reagan Building\, Washington\, D.C.
+DESCRIPTION:NVIDIA’s GTC in Washington\, D.C. Sold out; waitlist only (Conference $899\, Exhibits Only $375\, Full-Day Workshop $395). A free Conference Pass exists only for government-email registrants. Official site: https://www.nvidia.com/gtc/dc
+URL:https://www.nvidia.com/gtc/dc
+END:VEVENT
+BEGIN:VEVENT
+UID:the-international-ai-summit-26@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:The International AI Summit 26
+LOCATION:Steigenberger Wiltcher's\, Brussels\, Belgium
+DESCRIPTION:In-person Standard €180\, Reduced €130 (NGOs/academic/student)\, + 21% Belgian VAT; virtual attendance free. Official site: https://global-aiconference.com
+URL:https://global-aiconference.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ifsec-india-2026@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261206
+SUMMARY:IFSEC India 2026
+LOCATION:Bharat Mandapam\, New Delhi\, India
+DESCRIPTION:Security and fire-safety expo (Informa Markets). Official site: https://www.ifsecindia.com/
+URL:https://www.ifsecindia.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:gitex-global-2026@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:GITEX Global 2026
+LOCATION:Dubai World Trade Centre + Dubai Exhibition Centre\, Expo City\, Dubai\, UAE
+DESCRIPTION:Summit theme includes “AI Sovereignty & Scalability”. Official site: https://www.gitex.com/
+URL:https://www.gitex.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:awakened-leadership-a-workshop-with-deepak-chopra@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Awakened Leadership — a workshop with Deepak Chopra
+LOCATION:Imaginarium AliGunjan\, Alibaug
+DESCRIPTION:Invite-only workshop hosted by Nishith Desai Associates: two sessions on the seven principles from Deepak Chopra's The Soul of Leadership\, followed by a conversation with filmmaker Shekhar Kapur. 
+END:VEVENT
+BEGIN:VEVENT
+UID:meet2027-qbitai@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:MEET2027 (QbitAI)
+LOCATION:China
+DESCRIPTION:China-focused AI meeting. Low fit — listed for information\, monitored. 
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-new-york-2026@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261211
+SUMMARY:The AI Summit New York 2026
+LOCATION:Javits Center\, New York\, USA
+DESCRIPTION:Enterprise AI summit and expo; 11th edition; paid event. Official site: https://newyork.theaisummit.com
+URL:https://newyork.theaisummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:tie-global-summit-2026@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261216
+SUMMARY:TiE Global Summit 2026
+LOCATION:Brilliant Convention Centre\, Indore
+DESCRIPTION:Session: "Building Revenue-Owning AI Enterprises in the Agentic Era." Official site: https://tieglobalsummit.org
+URL:https://tieglobalsummit.org
+END:VEVENT
+BEGIN:VEVENT
+UID:ces-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas\, NV\, USA
+DESCRIPTION:Trade-only; passes from $149; the 2027 speaker call is closed. Official site: https://www.ces.tech/
+URL:https://www.ces.tech/
+END:VEVENT
+BEGIN:VEVENT
+UID:pravasi-bharatiya-divas-19th-convention@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270110
+SUMMARY:Pravasi Bharatiya Divas — 19th Convention
+LOCATION:Kolkata
+DESCRIPTION:Fees: NRI ₹5\,000 / ₹7\,500 / ₹10\,000 for 1/2/3 days; PIO/OCI/Foreign US $55 / $80 / $110; group registrations of 51–100 get 50%. The 20% early rebate is open until 7 Dec 2026. Official site: https://pbdindia.gov.in
+URL:https://pbdindia.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:vibrant-gujarat-global-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:Vibrant Gujarat Global Summit 2027
+LOCATION:Mahatma Mandir\, Gandhinagar
+DESCRIPTION:Official site: https://vibrantgujarat.com
+URL:https://vibrantgujarat.com
+END:VEVENT
+BEGIN:VEVENT
+UID:enterprise-ai-summit-gurugram-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Enterprise AI Summit Gurugram 2027
+LOCATION:DLF CyberHub\, Gurugram
+DESCRIPTION:Free registration via Luma. Official site: https://luma.com/9mbfdtjm
+URL:https://luma.com/9mbfdtjm
+END:VEVENT
+BEGIN:VEVENT
+UID:house-of-collaboration-davos-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270122
+SUMMARY:House of Collaboration Davos 2027
+LOCATION:Hotel Cresta Sun\, Davos\, Switzerland
+DESCRIPTION:Day Pass CHF 4\,800/day\, Week Pass CHF 7\,500\, Resident from CHF 8\,800\, all excluding 8.1% VAT. Official site: https://houseofcollaboration.com
+URL:https://houseofcollaboration.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-davos-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Ai Growth Summit — Davos (AiGA)
+LOCATION:Davos\, Switzerland (venue TBC)
+DESCRIPTION:Theme: AI & the Global Economic Outlook\, adjacent to the World Economic Forum. Official site: https://aigrowthassociation.com/events/ai-growth-summit-davos/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-davos/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-davos@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:AiGS Davos
+LOCATION:Davos\, Switzerland
+DESCRIPTION:AI & the Global Economic Outlook. Adjacent to the World Economic Forum. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:alpine-tech-forum-davos-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270120
+SUMMARY:Alpine Tech Forum Davos 2027
+LOCATION:Hotel Mountain Plaza\, Davos\, Switzerland
+DESCRIPTION:Theme “Grow Your Own Digital Sovereignty”. Day 1: digital trust & privacy in the age of AI cyberthreats; Day 2: digital sovereignty\, sovereign AI\, AI models and agents. Tickets via Luma\, approval required; speaking via partner packages only. Official site: https://www.alpinetechforum.com/
+URL:https://www.alpinetechforum.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:davos-assembly-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Davos Assembly 2027
+LOCATION:Davos-Klosters\, Switzerland
+DESCRIPTION:Independent five-day gathering; theme “Collective Action for the Future”. Single-Day Delegate CHF 1\,500; five-day Delegate CHF 3\,500; early registration ends 30 Nov 2026. Official site: https://davosassembly.com/
+URL:https://davosassembly.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:davos-innovation-week@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270120
+SUMMARY:Davos Innovation Week
+LOCATION:Davos\, Switzerland (venue not announced)
+DESCRIPTION:The eighth edition of the innovation summit for startups\, investors and leaders; participants apply. Official site: https://www.davosinnovationweek.com/
+URL:https://www.davosinnovationweek.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-hub-davos-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Hub Davos 2027
+LOCATION:Davos\, Switzerland
+DESCRIPTION:Invite-only; applications via Luma once registrations open (not open yet). Official site: https://hubdavos.com
+URL:https://hubdavos.com
+END:VEVENT
+BEGIN:VEVENT
+UID:world-economic-forum-annual-meeting-week-davos@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:World Economic Forum — Annual Meeting week\, Davos
+LOCATION:Davos-Klosters\, Switzerland
+DESCRIPTION:Theme “Deliberate Conversations on the Future”. No main-programme slot — the Annual Meeting is invitation-only and has no public speaker route. The Open Forum Davos is discontinued for 2027 — the free public-forum route no longer exists. A separate free local “Open Afternoon” runs Fri 22 Jan 2027\, for Graubünden residents only — register by 5 Jan 2027; programme in German. Official site: https://www.weforum.org
+URL:https://www.weforum.org
+END:VEVENT
+BEGIN:VEVENT
+UID:the-brain-house@mitenmehta.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Brain House
+LOCATION:The Icon\, Promenade 89\, Davos-Klosters
+DESCRIPTION:Davos Alzheimer's Collaborative brain-health house at WEF Davos\; panels include “AI\, the Brain and the Future of Human Advantage” (date and time TBD on the official page). Registration by email: inquiry@davosalzheimerscollaborative.org. Official site: https://davosalzheimerscollaborative.org/brainhouse2027
+URL:https://davosalzheimerscollaborative.org/brainhouse2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-infrastructure-leadership-summit-singapore-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:AI Infrastructure Leadership Summit Singapore 2027
+LOCATION:Fairmont Singapore
+DESCRIPTION:Official site: https://www.rafay.co/events/ai-infrastructure-leadership-summit---singapore-jan-2027
+URL:https://www.rafay.co/events/ai-infrastructure-leadership-summit---singapore-jan-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:global-conversations-ai-dinner@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Global Conversations AI Dinner
+LOCATION:Davos\, Switzerland (secure hotel)
+DESCRIPTION:A private dinner for leaders in artificial intelligence\, in the Global Conversations programme at a secure hotel in Davos. Wristband access: Gold or Black tiers. Official site: https://globalconversations.ch/access
+URL:https://globalconversations.ch/access
+END:VEVENT
+BEGIN:VEVENT
+UID:global-conversations-ai-nightcap@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Global Conversations AI Nightcap
+LOCATION:Davos\, Switzerland (secure hotel)
+DESCRIPTION:A late-evening session on artificial intelligence\, technology and society. Wristband access: Gold or Black tiers. Official site: https://globalconversations.ch/access
+URL:https://globalconversations.ch/access
+END:VEVENT
+BEGIN:VEVENT
+UID:global-conversations-ai-session@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Global Conversations AI Session
+LOCATION:Davos\, Switzerland (secure hotel)
+DESCRIPTION:Afternoon panels on artificial intelligence — from frontier research to real-world deployment across industries and governments. Wristband access: Gold or Black tiers. Official site: https://globalconversations.ch/access
+URL:https://globalconversations.ch/access
+END:VEVENT
+BEGIN:VEVENT
+UID:mrs-robotics-leadership-forum@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:MRS Robotics Leadership Forum
+LOCATION:Waldhotel Davos\, Davos Platz
+DESCRIPTION:Presented by Monaco Robot Show (MRS): leadership panels\, live robot demonstrations and executive networking on Physical AI and humanoid robotics. 4:00–6:00 PM CET. Invitation only\, limited to 50 guests; General Admission 1\,000 CHF. Official site: https://luma.com/waib-55dp
+URL:https://luma.com/waib-55dp
+END:VEVENT
+BEGIN:VEVENT
+UID:layers-of-trust-and-resilience@mitenmehta.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Layers of Trust & Resilience
+LOCATION:Davos\, Switzerland
+DESCRIPTION:Firstboard.io and The Content Bureau executive summit during WEF at Davos\; theme “The AI Imperative” — AI pressure-testing every layer of the enterprise. Speakers include Carmen Marsh (Founder\, Global Council for Responsible AI) and Subha Tatavarti (CEO\, os42.ai\; former CTO\, Wipro). Join the Conversation\; contact via contact@firstboard.io\; no form and no fee stated. Official site: https://firstboardio-contentbureau-davos2027.com
+URL:https://firstboardio-contentbureau-davos2027.com
+END:VEVENT
+BEGIN:VEVENT
+UID:davos-ai-summit@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Davos AI Summit
+LOCATION:The Dome\, Davos (Promenade 80\, Davos Platz)
+DESCRIPTION:Imagination in Action’s tenth Davos AI Summit\, with MIT CSAIL and Stanford HAI: The Science of New Worlds. 7:30 AM–6:00 PM. By request / invitation. Official site: https://imaginationinaction.co/2701davos/main
+URL:https://imaginationinaction.co/2701davos/main
+END:VEVENT
+BEGIN:VEVENT
+UID:davosweb3-roundtable@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:DavosWeb3 Roundtable
+LOCATION:Parsenn Gada\, Davos\, Switzerland
+DESCRIPTION:Institutional roundtable on the intersections of global finance and AI. 3:00–6:00 PM. Registration. Official site: https://davosweb3.com/
+URL:https://davosweb3.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:energy-shift-forum-davos@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Energy Shift Forum Davos
+LOCATION:Davos Platz\, Davos\, Switzerland
+DESCRIPTION:Morning session: AI\, Technology & Capital for the Energy Transition — how AI and technology are reshaping energy security\, demand\, infrastructure and capital flows. 9:00 AM–1:00 PM. Ticketed; General Admission 350 EUR (morning session only). Official site: https://luma.com/93jbg49a
+URL:https://luma.com/93jbg49a
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-lounge-davos-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Digital Lounge @ Davos 2027
+LOCATION:Zentrum Guggerbach\, Davos Platz
+DESCRIPTION:Executive forum on enterprise data\, AI and robotics\, including dinner. 9:00 AM–8:00 PM. By invitation; participation subject to confirmation. Official site: https://2027.digitalloungedavos.com/
+URL:https://2027.digitalloungedavos.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:italian-house-wef-morning-session@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Italian House @ WEF: Morning Session
+LOCATION:Obere Strasse 33\, Davos Platz (Web3 Hub Davos)
+DESCRIPTION:Italian House Davos opens Italian Day 2027 with a morning on AI\, Defense-Tech & Aerospace and Bio-Tech & Pharmaceutical Innovation\, hosted at Web3 Hub Davos. 8:30 AM–2:00 PM. Free\, subject to approval. Official site: https://luma.com/g49tjbev
+URL:https://luma.com/g49tjbev
+END:VEVENT
+BEGIN:VEVENT
+UID:responsible-ai-governance-investor-ceo-dinner@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Responsible AI Governance Investor & CEO Dinner
+LOCATION:Private hotel lounge near the Congress Centre\, Davos
+DESCRIPTION:The Digital Economist’s third annual invitation-only dinner for senior investors and chief executives\, on the governance foundations for large-scale\, trusted AI deployment. 7:00–10:00 PM. Invitation only\, free. Official site: https://luma.com/4sr7rj8i
+URL:https://luma.com/4sr7rj8i
+END:VEVENT
+BEGIN:VEVENT
+UID:davos-catalyst-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Davos Catalyst: AI Summit 2027
+LOCATION:Rätia Center\, Davos\, Switzerland (Promenade 40\, Davos Platz)
+DESCRIPTION:Independent AI summit during WEF Annual Meeting week; delegate applications via the official site. Official site: https://www.davoscatalyst.com/apply
+URL:https://www.davoscatalyst.com/apply
+END:VEVENT
+BEGIN:VEVENT
+UID:scalecon-jakarta-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:SCALECON Jakarta 2027
+LOCATION:Jakarta\, Indonesia
+DESCRIPTION:Theme: “The Agentic Enterprise”. Official site: https://scalecon.ai/
+URL:https://scalecon.ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-britain-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:AI Britain Summit 2027
+LOCATION:etc.venues County Hall\, London\, UK
+DESCRIPTION:No fee to attend; places by application. Official site: https://ai-britain.co.uk
+URL:https://ai-britain.co.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-qatar-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:Web Summit Qatar 2027
+LOCATION:Doha Exhibition & Convention Center\, Doha\, Qatar
+DESCRIPTION:Web Summit’s Gulf edition; 30\,000+ entrepreneurs and investors\, and a Gulf sovereign-tech audience. Official site: https://qatar.websummit.com/
+URL:https://qatar.websummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:hospitality-ai-exchange-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Hospitality AI Exchange 2027
+LOCATION:NYLO Las Colinas Hotel\, Irving\, TX\, USA
+DESCRIPTION:Paid: $399 members / $499 non-members. Official site: https://www.hftp.org/event/hospitality-ai-exchange
+URL:https://www.hftp.org/event/hospitality-ai-exchange
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-big-data-expo-global-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:AI & Big Data Expo Global 2027
+LOCATION:Olympia London\, UK
+DESCRIPTION:TechEx Global expo; eight co-located events including AI & Big Data and Physical AI. Official site: https://ai-expo.net/
+URL:https://ai-expo.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-london-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Ai Growth Summit — London (AiGA)
+LOCATION:London\, UK (venue TBC)
+DESCRIPTION:Theme: Enterprise AI Adoption in Finance. Official site: https://aigrowthassociation.com/events/ai-growth-summit-london/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-london@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:AiGS London
+LOCATION:London\, UK
+DESCRIPTION:Enterprise AI Adoption in Finance. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:technext-ai-cybersecurity-summit-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:TechNext AI & Cybersecurity Summit 2027
+LOCATION:Pullman Dubai Downtown\, Dubai
+DESCRIPTION:Dubai summit on AI\, cybersecurity and digital innovation\, organised by Internetshine Technologies and MENA Trade Enterprises; 40+ global speakers and the TechNext Awards. No ticket prices on the official page. Official site: https://technextcon.com/
+URL:https://technextcon.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:unc-ai-for-public-good-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:UNC AI for Public Good Conference 2027
+LOCATION:The Friday Center\, Chapel Hill\, NC\, USA
+DESCRIPTION:Featured speakers announced (Thompson Paine / Anthropic\, Richard Ingram / Google DeepMind\, Holden Thorp / Science\, Gina Loften\, Barbara Stephenson); registration now open. Registration fee $250 (Industry & Corporate Professionals / General Public). Official site: https://ai.unc.edu/conference/
+URL:https://ai.unc.edu/conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:developerweek-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:DeveloperWeek 2027
+LOCATION:Santa Clara Convention Center\, CA\, USA
+DESCRIPTION:Third-party DevNetwork event (not an AiGA summit). Paid passes from $195; the speaker call is closed. Official site: https://www.developerweek.com/
+URL:https://www.developerweek.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-expo-east-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Generative AI Expo East 2027
+LOCATION:Fort Lauderdale\, FL\, USA
+DESCRIPTION:Speaker call closed — final submission deadline was 9 Sep 2026. Official site: https://generativeaiexpo.com/east/call-for-speakers.aspx
+URL:https://generativeaiexpo.com/east/call-for-speakers.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:waicf-2027-world-ai-cannes-festival@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:WAICF 2027 (World AI Cannes Festival)
+LOCATION:Palais des Festivals\, Cannes\, France
+DESCRIPTION:World AI Cannes Festival. The free Expo Pass offer ends 3 Jan 2027; Delegate €795 (was €1\,195 + VAT) and VIP All Access €2\,195 (was €2\,795); both offers end 22 Nov. Speakers appear curated — no public call for speakers identified. Official site: https://waicf.com/
+URL:https://waicf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:uc-ai-and-health-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:UC AI and Health Conference 2027
+LOCATION:University of California
+DESCRIPTION:No registration fee; advance registration required; registration closes late Jan 2027 or at capacity. Official site: https://ai.universityofcalifornia.edu
+URL:https://ai.universityofcalifornia.edu
+END:VEVENT
+BEGIN:VEVENT
+UID:gatherverse-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270219
+SUMMARY:GatherVerse AI Summit 2027
+LOCATION:Virtual
+DESCRIPTION:Theme: “The Agentic Era: AI That Acts”. Official site: https://gatherverse.org/ai2027
+URL:https://gatherverse.org/ai2027
+END:VEVENT
+BEGIN:VEVENT
+UID:susecon-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:SUSECON 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:SUSE vendor conference; theme “Sovereign AI for an Open World”. Official site: https://www.susecon.com/
+URL:https://www.susecon.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-engineer-europe-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AI Engineer Europe 2027
+LOCATION:ExCeL London\, UK
+DESCRIPTION:Call for Speakers now open until 1 Jan 2027. Official site: https://ai.engineer/europe/2027
+URL:https://ai.engineer/europe/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icaildg-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270219
+SUMMARY:ICAILDG 2027
+LOCATION:Las Vegas\, NV\, USA
+DESCRIPTION:International Conference on AI\, Law & Digital Governance. Call for papers open\, paper deadline 21 Jan 2027; speaker fees US$349 / US$270 published. Official site: https://www.iastem.org/Conference/26949/ICAILDG/
+URL:https://www.iastem.org/Conference/26949/ICAILDG/
+END:VEVENT
+BEGIN:VEVENT
+UID:think-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Think!AI Summit 2027
+LOCATION:The Westin\, Pittsburgh\, PA\, USA
+DESCRIPTION:Speaker call open to Pittsburgh-regional companies only — listed for information. Official site: https://www.pghtech.org/events/ThinkAI2027-Call-for-Speakers
+URL:https://www.pghtech.org/events/ThinkAI2027-Call-for-Speakers
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-ai-conference-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:New York AI Conference 2027 (Open Summit AI)
+LOCATION:The Town Hall\, New York
+DESCRIPTION:Tickets $185 / $399 / $599; no free route and no speaker form. 
+END:VEVENT
+BEGIN:VEVENT
+UID:apr-s-cyber-slopes-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Après-Cyber Slopes Summit 2027
+LOCATION:Park City\, Utah
+DESCRIPTION:Call for Papers closed 20 Nov 2026. Official site: https://aprescyber.com
+URL:https://aprescyber.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-for-the-rest-of-us-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:AI for the rest of us 2027
+LOCATION:Museum of London Docklands\, London\, UK
+DESCRIPTION:Practitioner conference. Official site: https://aifortherestofus.live/london-2027
+URL:https://aifortherestofus.live/london-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-sovereignty-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Data & AI Sovereignty Summit 2027
+LOCATION:Pathé Palace\, Paris
+DESCRIPTION:Call for Papers closed 27 Nov 2026\, 23:59 Paris time; talks in French\, in person. Official site: https://data-ai-sovereignty.fr
+URL:https://data-ai-sovereignty.fr
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-ai-enterprise-summit-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:The Agentic AI Enterprise Summit 2027
+LOCATION:New York City
+DESCRIPTION:Speaker-interest form submitted; delegate passes paid (Delegate $2,900 / VIP $3,400). Official site: https://wisdomevents.us/ai-innovate
+URL:https://wisdomevents.us/ai-innovate
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-hospitality-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270303
+SUMMARY:AI Hospitality Summit 2027
+LOCATION:San Diego Marriott Mission Valley\, San Diego\, CA\, USA
+DESCRIPTION:Paid only (Early Bird $395 sold out; Standard $595 until 15 Jan 2027; registration closes 14 Feb 2027; 500 attendees cap); speakers are invited only. Official site: https://aihospitalityalliance.com/events
+URL:https://aihospitalityalliance.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-barcelona-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027
+LOCATION:Fira Gran Via\, Barcelona\, Spain
+DESCRIPTION:Passes from $899 excl. VAT; speaker submissions closed 5 Nov 2026. Official site: https://www.mwcbarcelona.com/
+URL:https://www.mwcbarcelona.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:first-technical-colloquium-amsterdam-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:FIRST Technical Colloquium Amsterdam 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Registration free. Call for papers closes 10 Jan 2027; theme “AI in incident response — attack and defense”; 45-minute talks\, in-person only. Plenary 3–4 Mar with an optional training day on 2 Mar\, downtown Amsterdam. Official site: https://www.first.org/events/colloquia/amsterdam2027/cfp
+URL:https://www.first.org/events/colloquia/amsterdam2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:trailscon-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:TRAILSCon 2027
+LOCATION:George Washington University\, Washington\, DC\, USA
+DESCRIPTION:Theme: “Agency and Agentic AI: Building Trust Through Research and Practice”. Call for Presentations closed 20 Nov 2026. Official site: https://trails.umd.edu
+URL:https://trails.umd.edu
+END:VEVENT
+BEGIN:VEVENT
+UID:duke-conference-on-society-centered-ai-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270306
+SUMMARY:Duke Conference on Society-Centered AI 2027
+LOCATION:Duke University\, Durham\, NC\, USA
+DESCRIPTION:Abstract submissions open via Google Forms. Official site: https://scai.duke.edu/events
+URL:https://scai.duke.edu/events
+END:VEVENT
+BEGIN:VEVENT
+UID:abundance-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270312
+SUMMARY:Abundance Summit 2027
+LOCATION:Los Angeles\, CA\, USA
+DESCRIPTION:Paid membership only\, faculty by invitation. Official site: https://abundance360.com/summit
+URL:https://abundance360.com/summit
+END:VEVENT
+BEGIN:VEVENT
+UID:humanx-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:HumanX 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, USA
+DESCRIPTION:Enterprise AI conference with a dedicated CAIO/CIO/CDO programme. Official site: https://www.humanx.co/
+URL:https://www.humanx.co/
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-on-generative-ai-and-freedom-of-expression-2027@mitenmehta.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Conference on Generative AI and Freedom of Expression 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Panellist applications open — apply by 30 Dec 2026. 9:00 AM–5:00 PM CET. Official site: https://futurefreespeech.org/call-for-participants-conference-on-generative-ai-and-freedom-of-expression/
+URL:https://futurefreespeech.org/call-for-participants-conference-on-generative-ai-and-freedom-of-expression/
+END:VEVENT
+BEGIN:VEVENT
+UID:amld-intelligence-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:AMLD Intelligence Summit 2027
+LOCATION:SwissTech Convention Center\, EPFL\, Lausanne\, Switzerland
+DESCRIPTION:Early-bird rates until 14 Jan 2027. Official site: https://appliedmldays.org
+URL:https://appliedmldays.org
+END:VEVENT
+BEGIN:VEVENT
+UID:peak-of-data-and-ai-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Peak of Data and AI 2027
+LOCATION:QEII Centre\, London\, UK
+DESCRIPTION:Registration now open but paid only (Early Bird £555 to 15 Jan 2027\, Regular £630). 
+END:VEVENT
+BEGIN:VEVENT
+UID:big-data-ai-world-london-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Big Data & AI World London 2027
+LOCATION:ExCeL London\, UK (Tech Show London)
+DESCRIPTION:Third-party event (not an AiGA summit). Free for technology buyers and end-users once registration opens; not yet open. Official site: https://www.techshowlondon.co.uk/big-data-ai-world
+URL:https://www.techshowlondon.co.uk/big-data-ai-world
+END:VEVENT
+BEGIN:VEVENT
+UID:software-factory-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Software Factory Summit 2027
+LOCATION:Virtual (Harness)
+DESCRIPTION:Call for papers open\, submissions close 31 Dec 2026; speakers notified 15 Jan 2027. Official site: https://harness.io/event/software-factory-summit
+URL:https://harness.io/event/software-factory-summit
+END:VEVENT
+BEGIN:VEVENT
+UID:vipss-2027-29th-annual-victoria-international-privacy-security-summit@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:VIPSS 2027 (29th Annual Victoria International Privacy & Security Summit)
+LOCATION:Victoria Conference Centre\, Victoria\, BC\, Canada
+DESCRIPTION:Call for Speakers closes 31 Dec 2026. Official site: https://rebootcommunications.com/call-for-speakers-vipss-2027/
+URL:https://rebootcommunications.com/call-for-speakers-vipss-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:amec-ai-day-nyc-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:AMEC AI Day NYC 2027
+LOCATION:New York City and Virtual
+DESCRIPTION:Practical AI for PR\, measurement\, research and insights. Call for Speakers open\, closes 6 Jan 2027. Official site: https://amecorg.com/amec-ai-day-nyc-2027/
+URL:https://amecorg.com/amec-ai-day-nyc-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-heroes-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:AI Heroes 2027
+LOCATION:(TAG Calabiana); Turin 21 May 2027 (Toolbox Coworking); Bologna 12 Nov 2027 (venue TBA)
+DESCRIPTION:Three editions\, one community. Call for Speakers via Pretalx: Milan proposals close 1 Feb 2027\, Turin 10 Apr 2027\, Bologna 1 Oct 2027. 30-minute talks\, English\, in person. Official site: https://aiheroes.it
+URL:https://aiheroes.it
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-austin-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Ai Growth Summit — Austin (AiGA)
+LOCATION:Austin\, TX\, USA (venue TBC)
+DESCRIPTION:Theme: AI\, Creativity & Consumer Technology\, adjacent to SXSW. Same-day clash with AiGA Silicon Valley. Official site: https://aigrowthassociation.com/events/ai-growth-summit-austin/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-austin/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-silicon-valley-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Ai Growth Summit — Silicon Valley (AiGA)
+LOCATION:Silicon Valley\, CA\, USA (venue TBC)
+DESCRIPTION:Theme: Frontier Model Infrastructure\, adjacent to NVIDIA GTC. Same-day clash with AiGA Austin. Official site: https://aigrowthassociation.com/events/ai-growth-summit-silicon-valley/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-silicon-valley/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-austin@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:AiGS Austin
+LOCATION:Austin\, TX\, USA
+DESCRIPTION:AI\, Creativity & Consumer Technology. Adjacent to SXSW. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-silicon-valley@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:AiGS Silicon Valley
+LOCATION:San Jose\, CA\, USA
+DESCRIPTION:Frontier Model Infrastructure. Adjacent to NVIDIA GTC. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:data-governance-ai-governance-master-data-management-conference-europe-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Data Governance\, AI Governance & Master Data Management Conference Europe 2027
+LOCATION:London\, UK
+DESCRIPTION:Conference & exhibition 15–16 Mar; workshops 17–19 Mar. Registration open. Early-bird 1 Day £877.50 + VAT up to 5 Day £2\,425.50 + VAT; standard £975–£2\,695 + VAT. Official site: https://irmuk.co.uk
+URL:https://irmuk.co.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-gtc-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027
+LOCATION:San Jose\, CA\, USA
+DESCRIPTION:Registration not open yet (notify-me only); no speaker call visible. Opens the same day as the AiGA Silicon Valley and AiGA Austin summits. Official site: https://www.nvidia.com/gtc
+URL:https://www.nvidia.com/gtc
+END:VEVENT
+BEGIN:VEVENT
+UID:dutch-ai-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Dutch AI Conference 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Call for Papers open until 18 Dec 2026 via Sessionize (selected speakers get full travel coverage). Official site: https://aiconference.nl
+URL:https://aiconference.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:enterprise-private-ai-uae-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Enterprise Private AI UAE 2027
+LOCATION:Dubai
+DESCRIPTION:Official site: https://airswipe-global.com
+URL:https://airswipe-global.com
+END:VEVENT
+BEGIN:VEVENT
+UID:edge-ai-foundation-munich-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:EDGE AI Foundation Munich 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Call for Presentations deadline Fri 18 Dec 2026; abstracts as PDF/DOC upload. Official site: https://edgeaifoundation.org
+URL:https://edgeaifoundation.org
+END:VEVENT
+BEGIN:VEVENT
+UID:amld-africa-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:AMLD Africa 2027
+LOCATION:Accra\, Ghana
+DESCRIPTION:Track 01 “Governing African AI — Sovereignty\, Rights & Accountability”; call for papers closes 6 Jan 2027. Official site: https://mlafrica.org/event/amld-africa-2027
+URL:https://mlafrica.org/event/amld-africa-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-expo-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:Agentic Expo 2027
+LOCATION:Olympia London\, UK
+DESCRIPTION:Paid: Early Bird £199 + VAT ends 30 Nov 2026; Final Release £299 + VAT from 1 Dec 2026. Official site: https://agenticexpo.ai
+URL:https://agenticexpo.ai
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-council-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:AI Council 2027
+LOCATION:San Francisco\, CA\, USA
+DESCRIPTION:Technical AI conference; Agent Infrastructure track. Official site: https://www.aicouncil.com/
+URL:https://www.aicouncil.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:hipther-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:HIPTHER AI Summit 2027
+LOCATION:OREA Hotel Andels Praha\, Prague\, Czech Republic
+DESCRIPTION:AI and cybersecurity summit (HIPTHER Prague Week). Official site: https://hipther.com/events/prague/ai-summit/
+URL:https://hipther.com/events/prague/ai-summit/
+END:VEVENT
+BEGIN:VEVENT
+UID:agent-copilot-summit-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:Agent & Copilot Summit 2027
+LOCATION:Gaylord Pacific Resort\, San Diego
+DESCRIPTION:Call for papers closed 4 Dec 2026 midnight EST; speakers get free registration. Official site: https://aisummitna.com/call-for-speakers
+URL:https://aisummitna.com/call-for-speakers
+END:VEVENT
+BEGIN:VEVENT
+UID:oai-2027-optimized-ai-conference@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:OAI 2027 (Optimized AI Conference)
+LOCATION:Cobb Galleria Centre\, Atlanta\, GA\, USA
+DESCRIPTION:Production AI conference. Official site: https://oaiconference.com/
+URL:https://oaiconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-ai-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Global AI Conference 2027
+LOCATION:Industry City\, Brooklyn\, New York\, USA
+DESCRIPTION:Also Copenhagen 26 Jan and Silicon Valley 5 Apr 2027. Free registration + Call for Speakers open. Official site: https://globalaiconference.city
+URL:https://globalaiconference.city
+END:VEVENT
+BEGIN:VEVENT
+UID:world-summit-ai-americas-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:World Summit AI Americas 2027
+LOCATION:Montréal\, Canada
+DESCRIPTION:World Summit AI’s Americas edition. Official site: https://americas.worldsummit.ai/
+URL:https://americas.worldsummit.ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:third-international-conference-on-artificial-intelligence-and-data-science-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:3rd International Conference on Artificial Intelligence & Data Science 2027
+LOCATION:Crowne Plaza\, Singapore
+DESCRIPTION:3rd International Conference on Artificial Intelligence and Data Science; conference 8–9 Apr with workshops 10 Apr\, at Crowne Plaza Singapore. Call for Abstracts open. Official site: https://datascience.averconferences.com
+URL:https://datascience.averconferences.com
+END:VEVENT
+BEGIN:VEVENT
+UID:leap-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:LEAP 2027
+LOCATION:Riyadh Exhibition & Convention Centre\, Malham\, Riyadh\, Saudi Arabia
+DESCRIPTION:Includes the DeepFest AI festival; the General Pass is free in the early-bird phase (to 15 Feb 2027). Official site: https://onegiantleap.com/
+URL:https://onegiantleap.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-in-finance-summit-ny-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:AI in Finance Summit NY 2027
+LOCATION:New York
+DESCRIPTION:Paid tickets; only a “Suggest a Speaker” link, no speaker application form. 
+END:VEVENT
+BEGIN:VEVENT
+UID:etsi-ai-and-data-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:ETSI AI and Data Conference 2027
+LOCATION:Sophia Antipolis\, France
+DESCRIPTION:Free of charge; registration opens mid-Jan 2027. Call for Contributions closed 30 Nov 2026. Official site: https://www.etsi.org/events/etsi-ai-and-data-conference-2027/
+URL:https://www.etsi.org/events/etsi-ai-and-data-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-cloud-next-27@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Google Cloud Next '27
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, NV\, USA
+DESCRIPTION:Full Conference pass $1\,099 early bird (1 Dec 2026–28 Jan 2027)\, $1\,699 standard\, $2\,299 last chance; registration opens 1 Dec 2026. Official site: https://cloud.withgoogle.com/next
+URL:https://cloud.withgoogle.com/next
+END:VEVENT
+BEGIN:VEVENT
+UID:autonomous-2027@mitenmehta.com
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:AUTONOMOUS 2027
+LOCATION:Pier 27\, San Francisco
+DESCRIPTION:Second edition of Frontier Media’s robotics and physical AI conference; 1,500+ attendees and 150+ speakers expected. Speaker applications open, rolling review, decisions inside four weeks. Official site: https://autonomousfuture.co/
+URL:https://autonomousfuture.co/
+END:VEVENT
+BEGIN:VEVENT
+UID:autodesk-devcon-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:Autodesk DevCon 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Call for Proposals deadline 9 Dec 2026. Official site: https://aps.autodesk.com
+URL:https://aps.autodesk.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-summit-gibraltar-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:AI Summit Gibraltar 2027
+LOCATION:Sunborn Yacht Hotel\, Gibraltar
+DESCRIPTION:Register-interest only; speaking is via direct contact. 
+END:VEVENT
+BEGIN:VEVENT
+UID:all-things-ai-2027@mitenmehta.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270421
+SUMMARY:All Things AI 2027
+LOCATION:Atlantic Union Bank Convention Center\, Raleigh\, NC\, USA
+DESCRIPTION:Submit a Talk live; 25-minute talks across ten tracks including Sovereign AI and Open Source + AI Governance\, Security & Compliance. Conference day Tue 20 Apr. Official site: https://events.allthingsai.org/events/all-things-ai-2027
+URL:https://events.allthingsai.org/events/all-things-ai-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:infraai-global-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:InfraAI Global Summit 2027
+LOCATION:Asteria Domus\, Athens Riviera
+DESCRIPTION:Theme “Capital\, Power and Sovereignty”. Registration open but paid (€995). 
+END:VEVENT
+BEGIN:VEVENT
+UID:iamphenom-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:IAMPHENOM 2027
+LOCATION:Pennsylvania Convention Center\, Philadelphia\, PA\, USA
+DESCRIPTION:“Share a Success Story” call for speakers closes 1 Dec 2026. Paid registration open. Official site: https://www.iamphenom.com
+URL:https://www.iamphenom.com
+END:VEVENT
+BEGIN:VEVENT
+UID:leaders-in-ai-summit-nyc-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270422
+SUMMARY:Leaders in AI Summit New York City 2027
+LOCATION:New York
+DESCRIPTION:Apply-to-attend only; no price shown and no public speaker call for papers. 
+END:VEVENT
+BEGIN:VEVENT
+UID:cityai-by-cityjs-conference-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:CityAI by CityJS Conference 2027
+LOCATION:Kensington Town Hall\, London
+DESCRIPTION:JavaScript and AI engineering conference (CityJS evolves into CityAI); hands-on workshops 21–22 Apr and main conference day 23 Apr. Call for Speakers open via Sessionize. Official site: https://london.cityaiconf.org
+URL:https://london.cityaiconf.org
+END:VEVENT
+BEGIN:VEVENT
+UID:gaia-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:GAIA Conference 2027
+LOCATION:Svenska Mässan\, Gothenburg\, Sweden
+DESCRIPTION:Call for Speakers deadline 14 Dec 2026; 25-min talks (20 + 5 Q&A). Official site: https://gaia.fish
+URL:https://gaia.fish
+END:VEVENT
+BEGIN:VEVENT
+UID:ghana-ai-summit-awards-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Ghana AI Summit & Awards 2027
+LOCATION:Accra\, Ghana
+DESCRIPTION:Call for Papers open until 26 Feb 2027 (Practitioner track\, 5\,000–7\,000-word papers); the form requires a full paper file or URL and rejects an abstract alone. Note: the official site gives 27–28 Apr; an aggregator lists 30–31 Mar — the official dates are the ones printed. Official site: https://ghanaaisummit.com/callforpapers
+URL:https://ghanaaisummit.com/callforpapers
+END:VEVENT
+BEGIN:VEVENT
+UID:agntcon-mcpcon-north-america-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:AGNTCon + MCPCon North America 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, USA
+DESCRIPTION:Call for proposals closes 18 Jan 2027\, 11:59 PM PST; 25-minute sessions. Europe edition: London\, 15–16 Sep 2027. Official site: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/
+URL:https://events.linuxfoundation.org/agntcon-mcpcon-north-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:mastering-ai-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:Mastering AI 2027
+LOCATION:Karlsruhe\, Germany
+DESCRIPTION:German-language conference; call for papers closed 19 Nov 2026. Official site: https://mastering-ai.eu
+URL:https://mastering-ai.eu
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-singapore-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Ai Growth Summit — Singapore (AiGA)
+LOCATION:Singapore (venue TBC)
+DESCRIPTION:Theme: AI Growth in APAC Markets. Official site: https://aigrowthassociation.com/events/ai-growth-summit-singapore/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-singapore@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:AiGS Singapore
+LOCATION:Singapore
+DESCRIPTION:AI Growth in APAC Markets. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:sentry-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:Sentry Summit 2027
+LOCATION:New York City (venue TBA)
+DESCRIPTION:Official site: https://www.sentrysummit.com/speakers
+URL:https://www.sentrysummit.com/speakers
+END:VEVENT
+BEGIN:VEVENT
+UID:enterprise-ai-summit-portland-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:Enterprise AI Summit Portland 2027
+LOCATION:Portland\, OR
+DESCRIPTION:$1,600 individual pass; no free registration and no public speaker call for papers found. 
+END:VEVENT
+BEGIN:VEVENT
+UID:boomi-world-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Boomi World 2027
+LOCATION:Orlando\, Florida
+DESCRIPTION:Call for Presentations closes 9 Dec 2026. Official site: https://boomiworld.com/call-for-papers
+URL:https://boomiworld.com/call-for-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:odsc-ai-east-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:ODSC AI East 2027
+LOCATION:Boston Convention & Exhibition Center\, Boston\, MA\, USA
+DESCRIPTION:Free Explore pass (Expo Hall) confirmed; the main event runs 10–12 May\, the Expo 11–12 May. Practitioner and training audience. Official site: https://odsc.ai/
+URL:https://odsc.ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:emtech-ai-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:EmTech AI 2027
+LOCATION:MIT campus\, Cambridge\, MA\, and online
+DESCRIPTION:MIT Technology Review 3-day immersive experience on moving AI from pilots to production\, for executives\, researchers and innovators. Paid; limited in-person tickets\, online attendance available. Official site: https://event.technologyreview.com/emtech-ai-2027/experience
+URL:https://event.technologyreview.com/emtech-ai-2027/experience
+END:VEVENT
+BEGIN:VEVENT
+UID:data-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Data Summit 2027
+LOCATION:Hyatt Regency Boston\, Boston\, MA\, USA
+DESCRIPTION:Apply to Speak open; no deadline published. Official site: https://www.dbta.com/datasummit/2027
+URL:https://www.dbta.com/datasummit/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:pycon-us-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270519
+SUMMARY:PyCon US 2027
+LOCATION:Long Beach Convention & Entertainment Center\, Long Beach\, CA
+DESCRIPTION:Call for Proposals closes 19 Dec 2026. Official site: https://us.pycon.org/2027/speaking/guidelines/
+URL:https://us.pycon.org/2027/speaking/guidelines/
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-of-ai-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Rise of AI Conference 2027
+LOCATION:Berlin\, Germany & Virtual
+DESCRIPTION:Curated one-day European AI leadership conference — Meta Stage\, Applied AI Stage\, Cognitive Lab and topic tables on sovereignty\, infrastructure\, agents and regulation; 300 on-site guests plus free livestream. Early-bird tickets until 31 Dec 2026. Official site: https://riseof.ai/conference-2027/
+URL:https://riseof.ai/conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:icof-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:iCOF 2027
+LOCATION:Edmonton\, Canada (hybrid)
+DESCRIPTION:Call for papers closes 31 Dec 2026 (via Microsoft CMT); “Responsible AI & Governance” track. Official site: https://www.icof.ca
+URL:https://www.icof.ca
+END:VEVENT
+BEGIN:VEVENT
+UID:fiate-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:FIATE 2027
+LOCATION:Philadelphia\, PA\, USA
+DESCRIPTION:Theme “The Future of Insight\, Accessibility\, Thought-Leadership & Engagement”; 1\,500 attendees; tracks include Leadership: Ethical AI & Governance. Call for papers closed 4 Dec 2026\, 11:59 PM EST. Selected speakers receive complimentary admission; speakers present twice in person. Official site: https://diversitycertification.regfox.com/fiate-2027-conference-speaker-proposals
+URL:https://diversitycertification.regfox.com/fiate-2027-conference-speaker-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-agent-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+SUMMARY:AI Agent Conference 2027
+LOCATION:New York Hilton Midtown\, New York City\, NY\, USA
+DESCRIPTION:Call for proposals open\, rolling basis\, no deadline. Official site: https://agentconference.com/call-for-proposals
+URL:https://agentconference.com/call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-stockholm-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Ai Growth Summit — Stockholm (AiGA)
+LOCATION:Stockholm\, Sweden (venue TBC)
+DESCRIPTION:Theme: Data Infrastructure & the Nordic Model. Official site: https://aigrowthassociation.com/events/ai-growth-summit-stockholm/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-stockholm@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:AiGS Stockholm
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Data Infrastructure & the Nordic Model. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:data-innovation-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Data Innovation Summit 2027
+LOCATION:Stockholm\, Sweden + online
+DESCRIPTION:Industry Day €269\, Full Access €599\, Online €299 (excluding VAT). Official site: https://www.datainnovationsummit.com
+URL:https://www.datainnovationsummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-sloan-cio-symposium-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:MIT Sloan CIO Symposium 2027
+LOCATION:Royal Sonesta\, Cambridge\, MA
+DESCRIPTION:24th Annual MIT Sloan CIO Symposium\, the nation's premier CIO event bringing together IT executives and MIT faculty. Paid; tickets on sale. Official site: https://mitcio.com/spaces/9299334/page
+URL:https://mitcio.com/spaces/9299334/page
+END:VEVENT
+BEGIN:VEVENT
+UID:machinecon-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:MachineCon 2027
+LOCATION:; New York 23 Jul 2027 (583 Park Avenue); Dallas 19 Nov 2027
+DESCRIPTION:Paid: Tokyo $2\,799\, New York $3\,999\, Dallas $2\,799. Official site: https://machinecon.aimmediahouse.com
+URL:https://machinecon.aimmediahouse.com
+END:VEVENT
+BEGIN:VEVENT
+UID:sxsw-london-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270530
+SUMMARY:SXSW London 2027
+LOCATION:Shoreditch\, London\, UK
+DESCRIPTION:Technology\, culture and business festival. Apply to Talk (speaker applications) closed 12 Nov 2026. Official site: https://sxswlondon.com
+URL:https://sxswlondon.com
+END:VEVENT
+BEGIN:VEVENT
+UID:devsum-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270529
+SUMMARY:DevSum 2027
+LOCATION:Södra Teatern\, Stockholm\, Sweden
+DESCRIPTION:Swedish developer conference. Call for papers open\, closes 8 Dec 2026. Official site: https://www.devsum.se
+URL:https://www.devsum.se
+END:VEVENT
+BEGIN:VEVENT
+UID:code-for-america-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270605
+SUMMARY:Code for America Summit 2027
+LOCATION:Washington\, D.C.
+DESCRIPTION:Call for Proposals closed 23 Nov 2026. Official site: https://summit.codeforamerica.org/call-for-proposals/
+URL:https://summit.codeforamerica.org/call-for-proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:ica-2027-preconference-human-centred-ai-assisted-and-smartified-public-communication@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:ICA 2027 Preconference — Human-centred\, AI-assisted and Smartified Public Communication
+LOCATION:University of Glasgow (Advanced Research Centre\, ARC)
+DESCRIPTION:Call for submissions opened 1 Dec 2026\, closes 31 Jan 2027 (AoE); 300–500-word abstract + 100-word statement; free of charge for accepted participants; decisions 15 Feb 2027. Official site: https://sites.google.com/sheffield.ac.uk/pubcommpreconf/
+URL:https://sites.google.com/sheffield.ac.uk/pubcommpreconf/
+END:VEVENT
+BEGIN:VEVENT
+UID:snowflake-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:Snowflake Summit 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, USA
+DESCRIPTION:Call for papers closes 22 Jan 2027; selected speakers receive a free full conference pass. Attendee registration opens mid-Jan 2027 (paid). Official site: https://www.snowflake.com/en/events/summit/call-for-papers/
+URL:https://www.snowflake.com/en/events/summit/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-london-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:The AI Summit London 2027
+LOCATION:Tobacco Dock\, London\, UK
+DESCRIPTION:Enterprise AI summit; speaker submissions are reviewed on a rolling basis. Official site: https://london.theaisummit.com/
+URL:https://london.theaisummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-toronto-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Ai Growth Summit — Toronto (AiGA)
+LOCATION:Toronto\, Canada (venue TBC)
+DESCRIPTION:Theme: AI in Analytics & Product Growth. Official site: https://aigrowthassociation.com/events/ai-growth-summit-toronto/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-in-production-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:AI in Production 2027
+LOCATION:The Catalyst\, Newcastle upon Tyne\, UK
+DESCRIPTION:Running AI/ML in production; speaker proposals close 29 Jan 2027. Official site: https://ai-in-production.jumpingrivers.com/
+URL:https://ai-in-production.jumpingrivers.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-toronto@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:AiGS Toronto
+LOCATION:Toronto\, Canada
+DESCRIPTION:AI in Analytics & Product Growth. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:rethinking-successful-ai@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:Rethinking Successful AI
+LOCATION:American University of Armenia\, Yerevan\, Armenia
+DESCRIPTION:Abstracts by email\, deadline 30 Jan 2027. Official site: https://philevents.org
+URL:https://philevents.org
+END:VEVENT
+BEGIN:VEVENT
+UID:the-paris-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270616
+SUMMARY:The Paris Conference 2027
+LOCATION:Collège de France\, Paris
+DESCRIPTION:Abstract submissions via EasyChair\, deadline 31 Dec 2026. Official site: https://paris-conference.com
+URL:https://paris-conference.com
+END:VEVENT
+BEGIN:VEVENT
+UID:accelerate-tomorrow-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270617
+SUMMARY:Accelerate Tomorrow AI Summit 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Official site: https://www.acceleratetomorrow.com
+URL:https://www.acceleratetomorrow.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-big-data-expo-north-america-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:AI & Big Data Expo North America 2027
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, USA
+DESCRIPTION:TechEx North America. Free Pass $0.00 available; Gold $599\, Ultimate $799. Official site: https://www.ai-expo.net
+URL:https://www.ai-expo.net
+END:VEVENT
+BEGIN:VEVENT
+UID:vivatech-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:VivaTech 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+DESCRIPTION:Paid only (Attendee €350\, Marketing Attendee €450\, Tech Attendee €450\, all excl. VAT); no free pass\, no public speaker application. Official site: https://vivatech.com/get-your-pass
+URL:https://vivatech.com/get-your-pass
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-for-good-global-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:AI for Good Global Summit 2027
+LOCATION:Palexpo\, Geneva\, Switzerland
+DESCRIPTION:UN/ITU summit (10th anniversary); passes from CHF 50; speaker submissions close 31 Dec 2026. Official site: https://aiforgood.itu.int/
+URL:https://aiforgood.itu.int/
+END:VEVENT
+BEGIN:VEVENT
+UID:databricks-data-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Databricks Data + AI Summit 2027
+LOCATION:San Francisco\, CA\, USA + Virtual
+DESCRIPTION:Registration not open yet (the Register link still resolves to the 2026 flow); no speaker call visible. Official site: https://www.databricks.com/dataaisummit
+URL:https://www.databricks.com/dataaisummit
+END:VEVENT
+BEGIN:VEVENT
+UID:geneva-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270623
+SUMMARY:Geneva AI Summit 2027
+LOCATION:Palexpo\, Geneva\, Switzerland
+DESCRIPTION:Fifth global AI governance summit; theme “Bridging Innovation and Trust”. Call for Inputs open until 18 Dec 2026; invitation-only. Official site: https://genevaaisummit.swiss
+URL:https://genevaaisummit.swiss
+END:VEVENT
+BEGIN:VEVENT
+UID:hitec-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:HITEC 2027
+LOCATION:Orange County Convention Center\, Orlando\, FL\, USA
+DESCRIPTION:Call for proposals opens 1 Dec 2026\, closes 7 Jan 2027; selected speakers receive complimentary full-conference registration. Official site: https://www.hftp.org
+URL:https://www.hftp.org
+END:VEVENT
+BEGIN:VEVENT
+UID:infinite-ai-conference-2027@mitenmehta.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:Infinite AI Conference 2027
+LOCATION:Mannheim
+DESCRIPTION:Call for papers open until 10 Jan 2027; developer-only. Official site: https://infinite-ai-conference.com/
+URL:https://infinite-ai-conference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-engineer-world-s-fair-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:AI Engineer World's Fair 2027
+LOCATION:Moscone West\, San Francisco\, CA\, USA
+DESCRIPTION:Programme\, speakers and tickets announcing soon. Official site: https://ai.engineer/worldsfair/2027
+URL:https://ai.engineer/worldsfair/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-berlin-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Ai Growth Summit — Berlin (AiGA)
+LOCATION:Berlin\, Germany (venue TBC)
+DESCRIPTION:Theme: AI Policy & Industry in the EU. Official site: https://aigrowthassociation.com/events/ai-growth-summit-berlin/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-berlin/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-berlin@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:AiGS Berlin
+LOCATION:Berlin\, Germany
+DESCRIPTION:AI Policy & Industry in the EU. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-paris-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Ai Growth Summit — Paris (AiGA)
+LOCATION:Paris\, France (venue TBC)
+DESCRIPTION:Theme: Applied AI\, From Research to Product. Official site: https://aigrowthassociation.com/events/ai-growth-summit-paris/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-paris@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:AiGS Paris
+LOCATION:Paris\, France
+DESCRIPTION:Applied AI\, From Research to Product. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:raise-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:RAISE Summit 2027
+LOCATION:Paris\, France
+DESCRIPTION:Paid only. Official site: https://raisesummit.com/
+URL:https://raisesummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:scenic-city-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270724
+SUMMARY:Scenic City Summit 2027
+LOCATION:UTC University Center\, Chattanooga\, TN
+DESCRIPTION:Call for Speakers closes 5 Jan 2027\, 11:01 PM Chicago. Official site: https://sessionize.com/SCS2027/
+URL:https://sessionize.com/SCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai4-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270806
+SUMMARY:Ai4 2027
+LOCATION:The Venetian\, Las Vegas\, NV\, USA
+DESCRIPTION:Large enterprise AI conference (20\,000 attendees). Official site: https://ai4.io/
+URL:https://ai4.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:visual-studio-live-artificial-intelligence-live-microsoft-hq-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Visual Studio Live! & Artificial Intelligence Live! @ Microsoft HQ 2027
+LOCATION:Microsoft Headquarters\, Redmond\, WA\, USA
+DESCRIPTION:Call for papers open via Sessionize\, proposals due Mon 14 Dec 2026\, 11:59 PM PST; 75-min breakouts\, 20-min fast focuses\, hands-on labs; speakers receive a stipend per session. Official site: https://sessionize.com/VSLAILMSHQ27
+URL:https://sessionize.com/VSLAILMSHQ27
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-at-black-hat-usa-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:The AI Summit at Black Hat USA 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, USA
+DESCRIPTION:One-day enterprise AI summit held alongside Black Hat USA (31 Jul–5 Aug 2027). Official site: https://blackhat.theaisummit.com
+URL:https://blackhat.theaisummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-tokyo-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Ai Growth Summit — Tokyo (AiGA)
+LOCATION:Tokyo\, Japan (venue TBC)
+DESCRIPTION:Theme: Gaming\, Mobile & AI. Official site: https://aigrowthassociation.com/events/ai-growth-summit-tokyo/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-tokyo@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:AiGS Tokyo
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Gaming\, Mobile & AI. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-ai-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
+SUMMARY:Agentic AI Summit 2027
+LOCATION:San Francisco\, CA\, USA
+DESCRIPTION:Hosted by the Responsible Decentralized Intelligence Foundation + Berkeley RDI. Speaker proposal details “coming soon” (no form yet). Early Bird tickets on sale via Luma (paid); livestream free. Official site: https://rdi.berkeley.edu/events/agentic-ai-summit-2027
+URL:https://rdi.berkeley.edu/events/agentic-ai-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-australia-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:The AI Summit Australia 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australia
+DESCRIPTION:Enterprise AI summit and expo\, co-located with Data Center World Australia. No speaker application form exists — the site has no call for papers\, only a Register your interest form. Official site: https://australia.theaisummit.com
+URL:https://australia.theaisummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-infra-summit-10x-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270903
+SUMMARY:AI Infra Summit: 10X 2027
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, USA
+DESCRIPTION:AI infrastructure summit\, 10th anniversary. The organiser’s event listing shows 30 Aug–2 Sep; the FAQ gives 31 Aug–2 Sep — verify at booking. Registration live; the speaker route is “Register Your Interest”\, not yet opened — no speaker application has been filed. Official site: https://www.ai-infra-summit.com/
+URL:https://www.ai-infra-summit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-riyadh-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Ai Growth Summit — Riyadh (AiGA)
+LOCATION:Riyadh\, Saudi Arabia (venue TBC)
+DESCRIPTION:Theme: Sovereign AI Investment & Growth. Official site: https://aigrowthassociation.com/events/ai-growth-summit-riyadh/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-riyadh@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:AiGS Riyadh
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Sovereign AI Investment & Growth. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:superai-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:SuperAI 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Asia's flagship AI gathering; Pro pass $999. Speaker applications are email-only and have not been sent. Official site: https://www.superai.com/
+URL:https://www.superai.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:agntcon-mcpcon-europe-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:AGNTCon + MCPCon Europe 2027
+LOCATION:London\, UK
+DESCRIPTION:Save-the-date only; venue\, programme and call for papers not yet published. Official site: https://events.linuxfoundation.org/agntcon-mcpcon-europe/
+URL:https://events.linuxfoundation.org/agntcon-mcpcon-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:gitex-ai-t-rkiye-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:GITEX Ai Türkiye 2027
+LOCATION:Istanbul Expo Center\, Hall 2\, Türkiye
+DESCRIPTION:Dates per the Investment and Finance Office of the Presidency of Türkiye (invest.gov.tr); official event site not yet confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ai-data-security-world-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:UK AI + Data Security World 2027
+LOCATION:JW Marriott Grosvenor House\, London\, UK
+DESCRIPTION:One-day summit for 200+ security\, data and privacy leaders; AI security and data protection — the sovereign-AI governance angle. Official site: https://aidatasecurityworld.com/
+URL:https://aidatasecurityworld.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-data-ldn-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:Big Data LDN 2027
+LOCATION:Olympia London\, UK
+DESCRIPTION:The UK’s leading data and AI expo; all 15 seminar theatres free to attend. Visitor registration not yet open — register your interest only. Official site: https://bigdataldn.com/
+URL:https://bigdataldn.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:civo-navigate-london-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Civo Navigate London 2027
+LOCATION:Convene\, 155 Bishopsgate\, London\, UK
+DESCRIPTION:Cloud\, AI and data sovereignty conference — Sovereignty and AI edition; 800+ tech leaders. Call for papers closes 30 Nov 2026\, 11:59 pm GMT. Super Early Bird £50 until 14 Dec 2026. Official site: https://www.civo.com/navigate/london/2027
+URL:https://www.civo.com/navigate/london/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-bengaluru-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Ai Growth Summit — Bengaluru (AiGA)
+LOCATION:Bengaluru\, India (venue TBC)
+DESCRIPTION:Theme: AI Talent & Scale in India. Official site: https://aigrowthassociation.com/events/ai-growth-summit-bengaluru/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-bengaluru@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:AiGS Bengaluru
+LOCATION:Bengaluru\, India
+DESCRIPTION:AI Talent & Scale in India. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:world-summit-ai-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:World Summit AI 2027
+LOCATION:Taets Art and Event Park\, Amsterdam\, Netherlands
+DESCRIPTION:Passes from €349 + VAT. Official site: https://worldsummit.ai/
+URL:https://worldsummit.ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-conference-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:The AI Conference 2027
+LOCATION:Moscone West\, San Francisco\, CA\, USA
+DESCRIPTION:Notify-only (early-access list); no tickets or speaker CFP visible. Official site: https://aiconference.com/
+URL:https://aiconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-it-symposium-xpo-2027@mitenmehta.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Gartner IT Symposium/Xpo 2027
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL
+DESCRIPTION:Gartner flagship CIO and IT executive conference; 7\,500+ CIOs and IT executives and 140+ Gartner analysts. Paid; registration open. Official site: https://www.gartner.com/us/symposium
+URL:https://www.gartner.com/us/symposium
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-big-data-expo-europe-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:AI & Big Data Expo Europe 2027
+LOCATION:RAI Amsterdam\, Netherlands
+DESCRIPTION:Free Pass €0 listed; 2027 free-pass registration now open. Official site: https://www.ai-expo.net/europe/
+URL:https://www.ai-expo.net/europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:augmented-enterprise-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:Augmented Enterprise Summit 2027
+LOCATION:Marriott Dallas Allen Hotel & Convention Center\, Allen\, TX\, USA
+DESCRIPTION:Enterprise XR\, AI and digital twins summit; 1\,200+ attendees\, 80+ speakers\, 40+ sessions. Registration open; enterprise end users can apply for a guest pass. Official site: https://augmentedenterprisesummit.com/registration/
+URL:https://augmentedenterprisesummit.com/registration/
+END:VEVENT
+BEGIN:VEVENT
+UID:nxt-ai-2027@mitenmehta.com
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:Nxt AI-2027
+LOCATION:San Jose + online
+DESCRIPTION:3rd International Conference on Next-Generation AI & Machine Learning (CO-IN Symposia). Call for abstracts; first-round deadline Thu 17 Dec 2026. Official site: https://nxtai-conference.com/
+URL:https://nxtai-conference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027
+LOCATION:MEO Arena\, Lisbon\, Portugal
+DESCRIPTION:Paid tickets (2-for-1 from €950). Official site: https://websummit.com/
+URL:https://websummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-abu-dhabi-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Ai Growth Summit — Abu Dhabi (AiGA)
+LOCATION:Abu Dhabi\, UAE (venue TBC)
+DESCRIPTION:Theme: Sovereign Wealth & AI Infrastructure. Official site: https://aigrowthassociation.com/events/ai-growth-summit-abu-dhabi/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-abu-dhabi@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:AiGS Abu Dhabi
+LOCATION:Abu Dhabi\, UAE
+DESCRIPTION:Sovereign Wealth & AI Infrastructure. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-cai-2027@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271203
+SUMMARY:IEEE CAI 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Sign-up-for-alerts only; the route is a paper submission\, not a speaker-talk application. Official site: https://cai.ieee.org/2027/
+URL:https://cai.ieee.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-dubai-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Ai Growth Summit — Dubai (AiGA)
+LOCATION:Dubai\, UAE (venue TBC)
+DESCRIPTION:Theme: AI & Digital Transformation in MENA. Same-day clash with AiGA New York. Official site: https://aigrowthassociation.com/events/ai-growth-summit-dubai/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-growth-summit-new-york-aiga@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Ai Growth Summit — New York (AiGA)
+LOCATION:New York\, NY\, USA (venue TBC)
+DESCRIPTION:Theme: AI\, Growth & Capital Markets. Same-day clash with AiGA Dubai. Official site: https://aigrowthassociation.com/events/ai-growth-summit-new-york/
+URL:https://aigrowthassociation.com/events/ai-growth-summit-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-dubai@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:AiGS Dubai
+LOCATION:Dubai\, UAE
+DESCRIPTION:AI & Digital Transformation in MENA. Date expected\, not confirmed. 
+END:VEVENT
+BEGIN:VEVENT
+UID:aigs-new-york@mitenmehta.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:AiGS New York
+LOCATION:New York\, NY\, USA
+DESCRIPTION:AI\, Growth & Capital Markets. Date expected\, not confirmed. 
+END:VEVENT
+END:VCALENDAR

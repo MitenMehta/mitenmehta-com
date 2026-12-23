@@ -1,0 +1,50 @@
+mitenmehta.com showcase repository
+Copyright 2026 Miten Mehta. All rights reserved except as stated below.
+
+DUAL LICENCE — READ THIS FIRST
+
+This repository contains two kinds of material, licensed differently:
+
+1. SOFTWARE CODE — Apache License 2.0.
+   The source code in this repository (program files, scripts, markup
+   templates, stylesheets and configuration that make the site run) is
+   licensed under the Apache License, Version 2.0. The full text is in
+   the LICENSE file in this repository. You may use, reproduce, modify
+   and distribute the code under that licence's terms, including its
+   patent grant, its "AS IS" warranty disclaimer, and its requirement
+   to retain this NOTICE file's attribution notices in redistributions.
+
+2. CONTENT — ALL RIGHTS RESERVED.
+   Everything else in this repository is NOT open source and is not
+   licensed to you: all writing, articles, essays, newsletters, book
+   content and excerpts (including S.O.V.E.R.E.I.G.N AI and the
+   S.O.V.E.R.E.I.G.N AI Brief), research reports, images, photographs,
+   audio, video, design, layout as expression, logos and brand assets.
+   Copyright 2026 Miten Mehta, all rights reserved. No part of the
+   content may be reproduced, adapted, distributed, or used to train
+   machine-learning models, in whole or in part, without prior written
+   permission, except for short attributed quotation permitted by law.
+
+BRAND AND TRADEMARKS
+
+"Miten Mehta", "mitenmehta.com", "S.O.V.E.R.E.I.G.N AI" and associated
+logos and visual identity are brand assets of Miten Mehta. Neither
+licence above grants any right to use them, except reasonable and
+customary use in describing the origin of the code, as the Apache
+License 2.0 itself provides. Do not use them in a way that suggests
+endorsement of, or affiliation with, any product or service.
+
+WHERE THE LINE FALLS
+
+If a file is code that makes the site run, item 1 applies. If a file
+is something a visitor reads, watches, or recognises as the brand,
+item 2 applies. Where a file mixes both (for example a template
+containing article text), the code is Apache-2.0 and the embedded
+content remains all rights reserved. If you are unsure, treat the
+material as reserved and ask: legal@mitenmehta.com.
+
+NO WARRANTY
+
+The code is provided "AS IS", without warranty of any kind, as stated
+in the Apache License 2.0. Nothing in this repository is investment,
+legal, or other professional advice.

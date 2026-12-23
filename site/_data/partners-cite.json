@@ -1,0 +1,13 @@
+{
+"chain": "T82 349 -> T83-T87 +16 -> 365 -> T88 +6 -> 371 -> T89 +3 -> 374 -> T90+T91 +6 -> 380 -> T92 +2 -> 382 -> T93+T94 +8 -> 390 (T93's 385 superseded by T94 before reaching M10; never printed) -> T95 +3 -> 393 -> T96 +4 -> 397 -> T97 +2 -> 399 -> T98 +2 -> 401 -> T99 +2 -> 403 (GFT Ventures + GRO8 Ventures, both VC) -> T100 +4 -> 407 -> T101 +5 -> 412 (Go Global Holdings + Go North Ventures, both FO; Gobi Partners + Good Protein Fund + Goodwater Capital, all VC; GlobeCap Ventures corrected to OTHER) -> T102 +5 -> 417 (Govin Capital + Gravity Fund + Great Oaks Venture Capital + Greatscale Ventures, all VC; Green Span Ventures, FO; Grid Ventures -> HELD) -> T103 +4 -> 421 (Growth Enjin Partners + GrowthCap Ventures + Gujarat Venture Finance Limited, all VC; Gulfscape Ventures, FO; Grow GCC by SSU Ventures + Growth Vision Partners corrected to OTHER) -> T104 +5 -> 426 (Gumi Cryptos Capital + Hercules Ventures + Hoxton Ventures, all VC; Heritage Holdings, FO; Hornbill Capital, PE; Hashtech Ventures corrected to OTHER) -> T105 +3 -> 429 (Humain Ventures, LLC + Icon Ventures + Idea Farm Ventures, all VC; HyperGrowth Partners corrected to OTHER; I.E Nurturing Business Ventures + IDEA Venture Partners -> HELD); people 705 -> 708; partner-level 588 -> 591; PE line unchanged 115·221·178 -> T106 +2 -> 431 (Illuminate Ventures + Impact X Capital Partners LLP, both VC; IkKa Ventures Pvt. Ltd. + IndiaSpark Ventures + Indigo Fund + Indo Count Retail Ventures Pvt Ltd corrected to OTHER); people 708 -> 710; partner-level 591 -> 593; PE line unchanged 115·221·178 -> T107 +5 -> 436 (Infinite Barakah Ventures + Inflexor Ventures + Info Edge Ventures, all VC; Infiply SME Growth Fund, PE; Inspovation Ventures, FO); people 710 -> 715; partner-level 593 -> 598; PE line 115·221·178 -> 116·222·179",
+"firms": 436,
+"fo": 36,
+"partner_level": 598,
+"pe": 116,
+"people": 715,
+"reconciled_by": "M38, via M24 tranche 107 (build_tranche107.py, web-verified pass 66, 2026-11-27) — reconciled exactly against master_firms.json (436 firms, first-hand read: PE 116 · VC 281 · SWF 3 · FO 36; derived_count 715; derived_partner_level 598)",
+"single_source": "This file is the ONE place the counts live in the build. The generator reads it and injects the numbers into every print (currently: /partners/ directory line only). No count is hard-coded in any page template.",
+"status": "PRINTABLE. STANDING RULE: re-confirm the cite with M38 before printing — more tranches may land Thu, and the printed figure must be the reconciled one AT BUILD TIME, not tonight's. At freeze (Thu EOD) re-confirm via Bhuvan/M38; if a newer reconcile has arrived, print that one instead. Do not print a stale cite.",
+"swf": 3,
+"vc": 281
+}

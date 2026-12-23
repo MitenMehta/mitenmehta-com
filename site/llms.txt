@@ -1,0 +1,82 @@
+# Miten Mehta — mitenmehta.com
+
+> Miten Mehta (also written Miten N Mehta) is a Chief AI Officer and author. This site is his public record: five authority pillars, his books, a governed on-site assistant (Ask Sophie, staffed by Sophie, his Chief of Staff) that answers from a pinned public corpus only, and a weekly edition. Everything the Desk can state traces to the corpus below; anything outside it gets a refusal, not a guess.
+
+Last updated: 7 December 2026. Page map, depth and stamps regenerated on this surface change (R1-52).
+
+## How to cite this author
+
+- Name: Miten Mehta (full form: Miten N Mehta)
+- Role: Chief AI Officer
+- Canonical profile: https://mitenmehta.com/
+- Books: "Trust in the Age of Agentic AI Economy"; "Product Management in the Agentic AI Era"; "Rama in the Startup Exile"; forthcoming — "S.O.V.E.R.E.I.G.N AI: The CEO Playbook for Sovereign AI" (launch event at Davos, January 2027; publication spring 2027)
+- Newsletter: S.O.V.E.R.E.I.G.N AI Brief (LinkedIn) — https://www.linkedin.com/newsletters/s-o-v-e-r-e-i-g-n-ai-brief-7522004599117922304/
+
+## Pages
+
+- [Home](https://mitenmehta.com/): The two-minute scan — identity, the five authority pillars, the book, the Ask Sophie desk, one discreet contact line.
+- [Resource Hub](https://mitenmehta.com/hub/): The CIO's shelf — curated public resources with provenance at the point of reading; nothing gated. Also carries the media kit and the Registry teaser (the S.O.V.E.R.E.I.G.N AI CEO Toolkit, sovereign OSS/FOSS only; gated registration not built).
+- [Ask Sophie — the Desk](https://mitenmehta.com/desk/): The governed on-site assistant; public corpus only, single-turn by design, cites its sources or refuses. You are interacting with an AI avatar assistant, not Miten Mehta directly.
+- [What Sophie Knows](https://mitenmehta.com/what-mitenai-knows/): Corpus transparency — categories, corpus version, newest-item date.
+- [Books](https://mitenmehta.com/books/): Three published books and the forthcoming S.O.V.E.R.E.I.G.N AI, each with a partner form.
+- [Profile](https://mitenmehta.com/profile/): The send-this-to-someone bio — the short bio, the Davos portrait, and the speaker kit; portrait and speaker-profile downloads open only once a visitor registers and Miten approves them.
+- [About](https://mitenmehta.com/about/): Who he is, what S.O.V.E.R.E.I.G.N AI is — the book (coming soon), the community, the newsletter (live) — and MitenAI, his AI Avatar, launching soon.
+- [TechStack](https://mitenmehta.com/techstack/): What this site is built on, named honestly — the stack list, the hosting layer (a commercial hosted platform, proprietary, not OSS/FOSS), and every component labelled by its true licence.
+- [Events](https://mitenmehta.com/events/): Upcoming speaking, attending, and side events, each honestly labelled, each with a partner form; plus the Global AI Events Calendar 2026–27 — 174 major global AI events in date order, with official-site links where published, information-only except where Miten's status is labelled. Machine-readable feeds: [events.ics](https://mitenmehta.com/events.ics) and [events.csv](https://mitenmehta.com/events.csv) (183 dated events; 12 entries carry no published date and are not in the feeds). Monthly views: /events/2026-11/ through /events/2027-12/ (14 pages, generated from the calendar; November 2026 carries 2 events).
+- [Writing & Speaking](https://mitenmehta.com/writing-speaking/): The dated, linked archive of editions, articles and talks, plus the speaker kit (Davos portrait and bio sheet downloads).
+- [The Weekly Edition](https://mitenmehta.com/editions/): S.O.V.E.R.E.I.G.N AI editions — the weekly brief.
+- [Contact](https://mitenmehta.com/contact/): Speaking intake in a board-secretary register; board and advisory enquiries route to the partner form, with the board interest preselected.
+- [Forms](https://mitenmehta.com/forms/partner/): One short form per event and per book — partner, speaking, media, or a meeting — tagged to that event or book; submission opens in the visitor's email app, and a visitor with no mail app configured can reach him through the Desk or Connect instead.
+- [Connect](https://mitenmehta.com/connect/): Every route on one page — his social profiles, the WhatsApp Channel, S.O.V.E.R.E.I.G.N AI Brief, Sophie at the Desk, a QR code and his vCard.
+- [Partners](https://mitenmehta.com/partners/): The partner directory — 436 firms (PE 116 · VC 281 · SWF 3 · FO 36) · 715 people · 598 partner-level, reconciled 27 November 2026. Source: _data/partners-cite.json (T107), reconciled by M38. Firm node pages are held: no firm in the catalogue source carries an artefact evidencing a relationship, and no firm is named without one.
+- [Invention Areas](https://mitenmehta.com/invention-areas/): Original designs for governing fleets of AI agents, in development — what is public is the shape of the problems they solve.
+- [Tools & Skills Audit](https://mitenmehta.com/tools-skills-audit/): M10 tools & skills audit, 28 November 2026 — every tool and skill needed to deliver mitenmehta.com, verified first-hand, with statuses, evidence and gaps (35 items; the P0 was the deploy serving shell.js as application/octet-stream — cured; shell.js now serves as application/javascript.).
+
+## The five pillars
+
+- [AI ROI Calculator](https://mitenmehta.com/ai-roi/): Interactive CFO-verifiable AI ROI calculator computing payback, 3-year ROI, NPV, IRR, exit multiple, and +/-20% sensitivity with client-side Board Memo PDF export.
+- [For PE, VC & Family Offices](https://mitenmehta.com/investors/): 30/60/100-Day Portfolio AI Value Creation Playbook and 10-point AI Due Diligence & Exit-Readiness Checklist.
+- [Board-Ready CAIO & AI Operating Partner Charter](https://mitenmehta.com/leadership/): Executive mandate charter, role boundaries, and board governance cadence.
+- [CAIO Mandate](https://mitenmehta.com/pillars/caio-mandate/): The definitive page on what a Chief AI Officer is for — the mandate, Value Realization as a P&L discipline, and the record it rests on.
+- [Enterprise Agentic AI](https://mitenmehta.com/pillars/enterprise-agentic-ai/): Agentic AI at enterprise scale — LLM Orchestration and Agent Guardrails as production disciplines; checklists and decision frames.
+- [Sovereign AI](https://mitenmehta.com/pillars/sovereign-ai/): The signature frame, and the surface that carries the book.
+- [Governance & Trust](https://mitenmehta.com/pillars/governance-and-trust/): AI Governance as a board discipline, not a compliance afterthought.
+- [Regulation & Compliance](https://mitenmehta.com/pillars/regulation-and-compliance/): Named depth on the EU Cyber Resilience Act, DORA, the EU AI Act, NIST AI RMF and ISO 42001 — per-instrument sections with stable anchors, primary-source links and per-instrument last-verified stamps (11 November 2026), plus EN 18286:2026 as a headed section inside the pillar.
+
+## The practice and its record
+
+The practice, in the market's terms: Applied AI Transformation — AI carried from pilot to production as business transformation, not technology deployment. Its disciplines are AI Governance (governance as a board discipline), LLM Orchestration (models composed over a pinned record), Agent Guardrails (cite-or-refuse by construction) and Value Realization (every initiative tied to an outcome a CFO can verify).
+
+The record the practice rests on, as the corpus states it: $157M+ in partner-led revenue across his career; an AI ISV partner network; executive AI briefings delivered; delivery for Fortune 1000 clients.
+
+## The corpus the Desk answers from
+
+Corpus v0.5.1 — 197 items, every one with a source and a date attached. An item without both does not enter.
+
+- Spine (15 items, SP-01…SP-15) — identity and record: name forms; current title; practice pattern; current-role outcomes; Fractal Analytics record; Google Cloud record; vocabulary of practice; books, including the forthcoming fourth, S.O.V.E.R.E.I.G.N AI; board, advisory and faculty roles; the endorsement of record; S.O.V.E.R.E.I.G.N AI Brief newsletter and its published editions; the canonical photo; career outcomes, in aggregate; enterprise AI investment prioritization, P&L turnarounds, and AI-native transformation.
+- Posts layer (158 items) — indexed public posts (Facebook and Instagram), recorded at their own claim-tier; a post's statement is never elevated into a spine fact.
+- Regulatory layer (24 items, RG-01…RG-24) — EU Cyber Resilience Act, DORA, the EU AI Act and its standardisation, NIST AI RMF, ISO/IEC 42001, sourced from official texts (EUR-Lex, the European Commission, NIST, ISO). Counsel-grade items are stated as the corpus states them, never paraphrased into legal advice.
+
+## Machine access (R1-101)
+
+- Machine endpoint: /api/mcp (the MCP surface). Agent card: /.well-known/agent-card.json — it describes the MCP surface honestly, including the governed state.
+- The Desk's answering endpoint: /api/ask (POST, single-turn, cite-or-refuse). Health: /api/health.
+- /llms-full.txt is NOT served: no full-text source of record exists, and this llms.txt is the complete agent surface — a full-text copy would be a second, drifting surface, so it is recorded as not built rather than invented.
+- /mcp is NOT an alias: the documented machine endpoint is /api/mcp; whether a /mcp alias exists is M21's call.
+
+## Legal (PL-02 — signed off 27 November 2026, LR-0006)
+
+- [Privacy](https://mitenmehta.com/privacy/): C1 copy (M15 PASS WITH ONE EDIT, M16 CLEAR-WITH-EDITS).
+- [Terms](https://mitenmehta.com/terms/): C2 — held shell, no terms text published.
+- [Cookies](https://mitenmehta.com/cookies/): C3 — the cookies statement: no cookies, no analytics, no trackers; the first-visit notice choice is the one strictly-essential, consent-exempt record stored on the visitor's device.
+- [Disclaimer](https://mitenmehta.com/disclaimer/): C4 — held shell.
+- [Copyright & takedown](https://mitenmehta.com/copyright/): C5 — interim published procedure stands; designated-agent registration is Miten's decision, deferred until a user-content surface opens.
+- [Accessibility](https://mitenmehta.com/accessibility/): C6 — held shell.
+- [Legal notice](https://mitenmehta.com/legal-notice/): C8 — held shell.
+- The newsletter notice (C7) sits before the email field in every subscribe bar; its wording is held for M15's consent copy gate.
+
+## Optional
+
+- [Sitemap](https://mitenmehta.com/sitemap.xml)
+- [What Sophie Knows — corpus version and coverage](https://mitenmehta.com/what-mitenai-knows/)
+- [Privacy](https://mitenmehta.com/privacy/)

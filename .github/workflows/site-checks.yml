@@ -1,0 +1,107 @@
+# GitHub FOSS testing for the mitenmehta.com mirror
+#
+# Runs FOSS tools over the mirrored site/ code on every push and pull request,
+# plus a weekly schedule. The mirror is a READ-ONLY copy of the Forgejo source
+# of truth (miten/mitenmehta-com, main). Nothing here deploys or publishes.
+#
+# Tools (all FOSS, all pinned):
+#   - html-validate (npm, MIT) — HTML validation
+#   - lychee (Rust, MIT/Apache-2.0) — link checking
+#   - @axe-core/cli (npm, MPL-2.0) — accessibility (axe-core)
+#   - jq (MIT) + xmllint (MIT) — JSON/XML validation
+#   - shell — tree-integrity check (file count + key files)
+#
+# The workflow tests the same pin-51 tree the Forgejo + Cloudflare legs
+# certify (118 files / 7,669,295 B), so GitHub is a fourth independent
+# testing platform alongside Forgejo, Cloudflare, and Hetzner tooling.
+name: site-checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Weekly, Monday 03:00 UTC — a standing health check on the mirror.
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  html-validate:
+    name: HTML validation (html-validate)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install html-validate
+        run: npm install -g html-validate@9
+      - name: Validate all HTML pages
+        run: |
+          html-validate "site/**/*.html" --max-warnings 0
+        # Note: the site carries known prefer-native-element noise in the
+        # local gate (70 warnings, all advisory). If that noise is carried
+        # into the mirror, relax --max-warnings or add an .htmlvalidate.json
+        # allow-list rather than forcing a pass.
+
+  link-check:
+    name: Link checking (lychee)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --accept 200,204,206,301,302,303,307,308 "site/**/*.html"
+          fail: true
+        # lychee checks href/src links. External links (LinkedIn, Davos, etc.)
+        # are live-checked; add --exclude for any host that rate-limits CI.
+
+  accessibility:
+    name: Accessibility (axe-core)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install axe-core CLI + Playwright Chromium
+        run: |
+          npm install -g @axe-core/cli@4
+          npx playwright@1 install chromium --with-deps
+      - name: Serve the site locally and run axe
+        run: |
+          npx --yes serve -l 8080 site &
+          SRV=$!
+          sleep 3
+          # Spot-check the three highest-traffic pages (home, events, desk).
+          # axe-core returns non-zero on any violation.
+          axe http://localhost:8080/ --exit
+          axe http://localhost:8080/events/ --exit
+          axe http://localhost:8080/desk/ --exit
+          kill $SRV
+
+  data-integrity:
+    name: Data integrity (JSON/XML + tree)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON + XML
+        run: |
+          jq empty site/.well-known/agent-card.json
+          xmllint --noout site/sitemap.xml
+          xmllint --noout site/feed.xml
+      - name: Tree integrity (118 files, key files present)
+        run: |
+          test "$(find site -type f | wc -l)" -eq 118
+          test -f site/index.html
+          test -f site/privacy/index.html
+          test -f site/copyright/index.html
+          test -f site/.well-known/agent-card.json
+          test -f site/llms.txt
+          test -f site/sitemap.xml
+          echo "tree OK: 118 files, key files present"
