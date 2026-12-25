@@ -32,6 +32,15 @@ Last updated: 7 December 2026. Page map, depth and stamps regenerated on this su
 - [Invention Areas](https://mitenmehta.com/invention-areas/): Original designs for governing fleets of AI agents, in development — what is public is the shape of the problems they solve.
 - [Tools & Skills Audit](https://mitenmehta.com/tools-skills-audit/): M10 tools & skills audit, 28 November 2026 — every tool and skill needed to deliver mitenmehta.com, verified first-hand, with statuses, evidence and gaps (35 items; the P0 was the deploy serving shell.js as application/octet-stream — cured; shell.js now serves as application/javascript.).
 
+## Curated Reference Lists (Updated 24 December 2026)
+
+- [Top AI Systems, Frontier Models & Enterprise Benchmarks](https://mitenmehta.com/top-ai/): Curated Reference Index v1 covering frontier foundation models, open-weight sovereign alternatives, and independent evaluation benchmarks.
+- [Foundational & Sovereign AI Research Papers](https://mitenmehta.com/ai-research/): Curated Reference Index v1 of canonical research papers on Transformers, scaling laws, RLHF, reasoning, retrieval, agents, and AI governance.
+- [Open-Source AI & Sovereign Infrastructure Stack](https://mitenmehta.com/oss/): Curated Reference Index v1 of open-source inference, routing, vector persistence, secrets, identity, and multi-agent orchestration components.
+- [MCP, A2A & Governed Agent Protocol Standards](https://mitenmehta.com/mcp-api/): Curated Reference Index v1 of open protocols, contracts, delegated authorization, observability, and threat frameworks for enterprise agent fleets.
+- [Curated Executive AI Briefings & Research Newsletters](https://mitenmehta.com/newsletter/): Curated Reference Index v1 of high-signal executive briefings, research digests, and semiconductor/market structure newsletters.
+- [AI Capital Allocation, Infrastructure Economics & PE/VC Market Maps](https://mitenmehta.com/investment/): Curated Reference Index v1 of institutional AI investment benchmarks, enterprise spending studies, and PE/VC underwriting frameworks.
+
 ## The five pillars
 
 - [AI ROI Calculator](https://mitenmehta.com/ai-roi/): Interactive CFO-verifiable AI ROI calculator computing payback, 3-year ROI, NPV, IRR, exit multiple, and +/-20% sensitivity with client-side Board Memo PDF export.
