@@ -67,13 +67,14 @@
     <nav class="areas-nav" id="areas-nav" aria-label="Areas">
       <a href="/">Dashboard</a>
       <a href="/pillars/caio-mandate/" aria-current="page">Work</a>
+      <a href="/ai-roi/">AI ROI</a>
       <a href="/books/">Library</a>
       <a href="/partners/">Network</a>
       <a href="/events/">Events</a>
-      <a href="/hub/#media-kit">Media</a>
+      <a href="/writing-speaking/">Media</a>
     </nav>
     <div class="topbar-actions">
-      <button class="search-btn" type="button" data-open-dialog="search-dialog">Search <kbd>&#8984;K</kbd></button>
+      <button class="search-btn" type="button" data-open-dialog="search-dialog" aria-label="Search the site">Search <kbd>&#8984;K</kbd></button>
       <a class="ask-avatar" href="/desk/" aria-label="Ask Sophie, Chief of Staff to Miten Mehta"><img src="/assets/sophie-avatar.webp" width="32" height="32" alt=""><span class="ai-badge" aria-hidden="true">AI</span></a>
     </div>
   </div>
@@ -176,10 +177,11 @@
     <nav aria-label="Footer">
       <a href="/">Dashboard</a>
       <a href="/pillars/caio-mandate/">Work</a>
+      <a href="/ai-roi/">AI ROI</a>
       <a href="/books/">Library</a>
       <a href="/partners/">Network</a>
       <a href="/events/">Events</a>
-      <a href="/hub/#media-kit">Media</a>
+      <a href="/writing-speaking/">Media</a>
       <a href="/desk/">Ask Sophie</a>
       <a href="/contact/">Contact</a>
     </nav>
@@ -191,7 +193,7 @@
       <ul>
         <li><strong>Cloudflare Workers + KV</strong> — the site's edge runtime and key-value store. The pages and the Desk run here. Hosted platform (proprietary, not OSS/FOSS).</li>
         <li><strong>Forgejo</strong> — the filing home and the site's source of record. The site lives in the repo miten/mitenmehta-com and deploys from a git tag; every work product lands as a pull request, and nothing ships from a local copy.</li>
-        <li><strong>Corpus v0.5.1</strong> — 197 items. The Desk answers only from this public record, and cites or refuses.</li>
+        <li><strong>Corpus v0.5.1</strong> — 198 items. Ask Sophie answers from the published record on this site and cites her sources; where the record does not cover a question, she says so.</li>
         <li><strong>Sophie</strong> — the Desk. Chief of Staff to Miten. She answers from the public record, cites her source, or declines.</li>
         <li><strong>Key-value storage + flat JSON cite files</strong> — no database server; the data is files you can read.</li>
         <li><strong>Penpot + W3C design tokens + Inter</strong> — designed in the open, set in a free typeface.</li>
@@ -202,18 +204,19 @@
       </ul>
     </div>
     <p class="meta">&copy; 2026 Miten Mehta</p>
-    
+    <p class="meta">Updated 7 December 2026 · Site V1.5</p>
     <nav aria-label="Legal">
       <a href="/privacy/">Privacy</a>
-      <a href="/terms/">Terms (Draft)</a>
+      <a href="/terms/">Terms</a>
       <a href="/cookies/">Cookies</a>
       <button type="button" data-consent-settings>Consent settings</button>
-      <a href="/disclaimer/">Disclaimer (Draft)</a>
+      <a href="/disclaimer/">Disclaimer</a>
       <a href="/copyright/">Copyright &amp; takedown</a>
-      <a href="/accessibility/">Accessibility (Draft)</a>
-      <a href="/legal-notice/">Legal notice (Draft)</a>
+      <a href="/accessibility/">Accessibility</a>
+      <a href="/legal-notice/">Legal notice</a>
     </nav>
   </div>
+<p class="meta">Views expressed here are my own and do not represent any employer or organisation I am affiliated with.</p>
 </footer>
 <button class="sophie-entry" type="button" data-open-dialog="sophie-dialog">
   <img src="/assets/sophie-avatar.webp" width="32" height="32" alt="">
