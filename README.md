@@ -8,8 +8,8 @@
 **Home for AI leaders — information and opportunities to connect, share and
 partner in one place.**
 
-[Site](https://mitenmehta.com) · [Research](https://mitenmehta.com) ·
-[Brief](https://mitenmehta.com) ·
+[Site](https://mitenmehta.com) · [Research](https://mitenmehta.com/ai-research/) ·
+[AI ROI](https://mitenmehta.com/ai-roi/) ·
 [LinkedIn](https://www.linkedin.com/in/mitenmehta) ·
 [X](https://x.com/MitenMehta39201)
 
@@ -32,6 +32,19 @@ private.
 - **Research library** — 233,000+ reports indexed, original sources cited.
 - **3 published books · S.O.V.E.R.E.I.G.N AI forthcoming** — launch event at
   Davos, January 2027; publication spring 2027 (sovereignaibrief.com).
+
+## For AI leaders
+
+Information and opportunities to connect, share and partner — framework,
+Desk Q&A with citations, events, books and the research library, in one
+place at [mitenmehta.com](https://mitenmehta.com). Member registration
+opens soon.
+
+## Dedicated agents
+
+Built and maintained with a dedicated agent team under governance gates:
+fail-closed checks before anything public ships, signed receipts after.
+This repo itself is mirrored daily behind a fail-closed public-push guard.
 
 ## Licence
 
