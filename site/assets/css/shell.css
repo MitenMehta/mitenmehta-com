@@ -484,3 +484,10 @@ canvas table, .canvas table { border-collapse: collapse; width: 100%; margin: 0 
 @media (max-width: 768px) {
   .vision-principles { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* FIX-4 drawer ask-box (M10, 26 Dec 2026) */
+.drawer-ask textarea{width:100%;box-sizing:border-box;font-size:16px;padding:.6rem;border:1px solid var(--line,#c9c2b4);border-radius:.5rem}
+.drawer-ask label{display:block;margin:.6rem 0 .3rem}
+.drawer-ask .clickwrap label{display:inline}
+.drawer-ask-btn{min-height:48px;padding:.7rem 1.6rem}
+#drawer-answer{margin-top:.8rem}

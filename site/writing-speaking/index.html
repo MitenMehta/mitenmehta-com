@@ -176,7 +176,8 @@
       <a href="/contact/">Contact</a>
     </nav>
     <p class="meta">The weekly brief — S.O.V.E.R.E.I.G.N AI Brief, one edition a week. <a href="https://www.linkedin.com/newsletters/s-o-v-e-r-e-i-g-n-ai-brief-7522004599117922304/">Subscribe on LinkedIn</a> · <a href="/editions/">Past editions</a></p>
-    <p class="meta">Connect — <a href="https://www.linkedin.com/in/mitenmehta">LinkedIn</a> · <a href="https://x.com/MitenMehta39201">X</a> · <a href="https://www.instagram.com/mitennmehta">Instagram</a> · <a href="https://www.threads.net/@mitennmehta">Threads</a> · <a href="https://www.facebook.com/mitennmehta">Facebook</a> · <a href="https://medium.com/@MitenNMehta">Medium</a> · <a href="https://www.youtube.com/@sovereignaibrief">YouTube</a> · <a href="https://t.me/MitenMehtaAI">Telegram</a> · <a href="https://whatsapp.com/channel/0029Vb9Q4V484OmDnrwPda30">WhatsApp Channel</a> · <a href="/connect/">All routes on one page</a></p>
+    <p class="meta">Connect — <a href="https://www.linkedin.com/in/mitenmehta">LinkedIn</a> · <a href="https://x.com/MitenMehta39201">X</a> · <a href="https://www.instagram.com/mitennmehta">Instagram</a> · <a href="https://www.threads.net/@mitennmehta">Threads</a> · <a href="https://www.facebook.com/mitennmehta">Facebook</a> · <a href="https://medium.com/@MitenNMehta">Medium</a> · <a href="https://www.youtube.com/@sovereignaibrief">YouTube</a> · <a href="https://t.me/MitenMehtaAI">Telegram</a> · <a href="https://whatsapp.com/channel/0029Vb9Q4V484OmDnrwPda30">WhatsApp Channel</a> · <a href="https://github.com/MitenMehta">GitHub</a> · <a href="/connect/">All routes on one page</a></p>
+    <p class="meta">Sophie, Chief of Staff — <a href="https://www.linkedin.com/in/sophie-mehta-ba6669446">LinkedIn</a> · <a href="https://x.com/sophiemmehta">X</a> · <a href="https://www.instagram.com/sophiemmehta">Instagram</a> · <a href="https://www.facebook.com/sophiemmehta">Facebook</a> · <a href="https://www.youtube.com/@sophiemmehta">YouTube</a> · <a href="https://t.me/sophiemmehta">Telegram</a> · <a href="https://www.reddit.com/user/SophieMMehta">Reddit</a></p>
     <div class="techstack" id="techstack">
       <h2>Built on</h2>
       <p class="meta">What this site runs on — the stack, named honestly. <a href="/techstack/">See the stack</a></p>
@@ -225,10 +226,20 @@
       <li>Connect you with Miten's office</li>
     </ul>
     <p class="worked-example"><strong>An example from the public record.</strong> Asked “Who is Miten Mehta?” — “Miten Mehta (also listed as Miten N Mehta) is publicly identified as a Chief AI Officer [SP-01][SP-02]. His practice pattern is described as partner-led business development, using alliances and go-to-market execution to turn AI into cost efficiency, shorter cycle times, revenue growth and stakeholder value [SP-03].”</p>
-    <p class="governed" data-slot="sophie-governed-line">Ask Sophie is live — she answers from the public record, and cites or refuses. Single-turn, by design.</p>
-    <p><a class="btn btn-gold" href="/desk/">Ask Sophie on the Desk</a>
-    <a class="btn btn-quiet" href="/contact/">Request a meeting</a></p>
-    <p class="meta">Asking happens on the Ask Sophie page — no live ask-box sits off /desk/ in Phase 1. Meeting requests are captured by the office, never presented as booked here. Sophie proposes; she acts only on your explicit yes.</p>
+    <p class="governed" data-slot="sophie-governed-line">Sophie answers from the published record on this site and cites her sources; where the record does not cover a question, she says so. Single-turn, by design.</p>
+    <form id="drawer-ask-form" class="drawer-ask" action="#" method="post">
+      <label for="drawer-question">Your question</label>
+      <textarea id="drawer-question" name="question" rows="3" placeholder="Ask about Miten's work, the book, the framework…" required></textarea>
+      <p class="clickwrap"><label><input type="checkbox" name="consent" value="yes" required> <span>I have read the <a href="/privacy/">Privacy</a> notice. I understand my question is sent only to produce its response — it is not stored, logged or used for anything else.</span></label></p>
+      <p><button class="btn drawer-ask-btn" type="submit">Ask</button>
+      <a class="btn btn-quiet" href="/contact/">Request a meeting</a></p>
+      <div id="drawer-answer" aria-live="polite" hidden>
+        <p id="drawer-status" class="meta"></p>
+        <p id="drawer-answer-text"></p>
+        <p id="drawer-citations" class="meta"></p>
+      </div>
+    </form>
+    <p class="meta">Meeting requests are captured by the office, never presented as booked here. Sophie proposes; she acts only on your explicit yes.</p>
     <p><button class="btn btn-quiet dialog-close" type="button" data-close-dialog>Close</button></p>
   </div>
 </dialog>

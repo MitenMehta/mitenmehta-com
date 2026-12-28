@@ -184,3 +184,53 @@
     }
   };
 })();
+
+/* FIX-4 drawer ask-box (M10, 26 Dec 2026): same /api/ask as the Desk,
+   single-turn, cite-or-refuse. Honest-busy on 429: gated copy, retry
+   time only if the worker returns it, never decorative. */
+(function () {
+  var form = document.getElementById("drawer-ask-form");
+  if (!form) return;
+  var box = document.getElementById("drawer-answer");
+  var status = document.getElementById("drawer-status");
+  var text = document.getElementById("drawer-answer-text");
+  var cites = document.getElementById("drawer-citations");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var q = document.getElementById("drawer-question").value.trim();
+    if (!q) return;
+    box.hidden = false;
+    status.textContent = "Asking the record…";
+    text.textContent = ""; cites.textContent = "";
+    text.removeAttribute("data-ai-generated");
+    fetch("/api/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question: q })
+    }).then(function (r) {
+      return r.json().then(function (b) { return { status: r.status, ok: r.ok, body: b }; });
+    }).then(function (res) {
+      if (res.status === 429) {
+        var msg = "Sophie has reached today's answering limit.";
+        if (res.body && res.body.retry_after) {
+          msg += " She answers again from " + res.body.retry_after + ".";
+        }
+        status.textContent = msg;
+        return;
+      }
+      if (!res.ok || (res.body && res.body.error)) {
+        status.textContent = (res.body && res.body.error) ||
+          "The Desk could not reach the record — try again in a moment";
+        return;
+      }
+      status.textContent = "";
+      text.textContent = res.body.answer || "";
+      text.setAttribute("data-ai-generated", "true");
+      if (res.body.citations && res.body.citations.length) {
+        cites.textContent = "Sources: " + res.body.citations.join(" · ");
+      }
+    }).catch(function () {
+      status.textContent = "The Desk could not reach the record — try again in a moment";
+    });
+  });
+})();

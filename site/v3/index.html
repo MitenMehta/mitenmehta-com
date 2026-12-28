@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Sophie — Miten Mehta</title>
+<style>
+:root{--navy:#0b1f3a;--gold:#c9a227;--ink:#eef2f8;--mut:#9fb0c7;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(1200px 700px at 50% -10%,#16345f,var(--navy));color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:1rem;padding:.9rem 1.2rem}
+header .brand{font-weight:700;letter-spacing:.02em}
+nav{margin-left:auto;display:flex;gap:1.1rem}nav a{color:var(--mut);text-decoration:none;font-size:.95rem;padding:.7rem .2rem;min-height:44px;display:inline-flex;align-items:center}nav a:hover{color:var(--ink)}
+.layout{flex:1;display:grid;grid-template-columns:220px 1fr 260px;gap:1rem;width:min(1280px,96vw);margin:0 auto}
+aside{padding:1.2rem .6rem;color:var(--mut);font-size:.92rem}
+aside h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold)}
+aside a{display:block;color:var(--mut);text-decoration:none;padding:.35rem 0}aside a:hover{color:var(--ink)}
+main{display:flex;flex-direction:column;justify-content:center;padding:2rem 0 3rem;min-width:0}
+@media(max-width:900px){.layout{grid-template-columns:1fr}aside{display:none}header{flex-wrap:wrap;gap:.4rem}nav{gap:.7rem;margin-left:0}
+#mobile-context{display:block;position:sticky;bottom:0;background:rgba(11,31,58,.95);border-top:1px solid var(--line);padding:.7rem .9rem;font-size:.88rem;color:var(--mut)}
+#mobile-context a{color:var(--gold)}}
+#mobile-context{display:none}
+.avatar{width:72px;height:72px;border-radius:50%;border:2px solid var(--gold)}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;margin:1rem 0 .4rem}
+.sub{color:var(--mut);margin:0 0 1.6rem}
+.prompt{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1rem;backdrop-filter:blur(8px)}
+.prompt textarea{width:100%;background:transparent;border:0;color:var(--ink);font-size:16px;resize:none;outline:none;font-family:inherit}
+.prompt .row{display:flex;align-items:center;gap:.8rem;margin-top:.6rem}
+.consent{color:var(--ink);font-size:.86rem;flex:1;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.45);border-radius:.6rem;padding:.55rem .7rem}.consent a{color:var(--gold)}
+.ask{background:var(--gold);color:#141414;border:0;border-radius:999px;min-height:48px;padding:.7rem 1.7rem;font-weight:700;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:.65rem 1rem;min-height:44px;cursor:pointer;font-size:.9rem}
+.chip:hover{color:var(--ink);border-color:var(--gold)}
+#answer{margin-top:1.4rem;background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1.1rem}
+#status{color:var(--mut)}#cites{color:var(--gold);font-size:.9rem}
+footer{padding:1rem 1.2rem;color:var(--mut);font-size:.85rem;display:flex;flex-wrap:wrap;gap:.9rem}
+footer a{color:var(--mut)}
+</style></head><body>
+<header><span class="brand">Miten Mehta</span>
+<nav aria-label="Main"><a href="/desk/">Ask</a><a href="/pillars/caio-mandate/">Work</a><a href="/books/">Library</a><a href="/events/">Events</a><a href="/connect/">Connect</a></nav></header>
+<div class="layout">
+<aside aria-label="Library"><h2>Library</h2>
+<a href="/pillars/caio-mandate/">Work — CAIO mandate</a>
+<a href="/books/">S.O.V.E.R.E.I.G.N AI</a>
+<a href="/events/">Events</a>
+<a href="/editions/">The Brief</a>
+<a href="/partners/">Network</a>
+<a href="/connect/">Connect</a></aside>
+<main>
+<img class="avatar" src="/assets/sophie-avatar.webp" alt="Sophie, Chief of Staff">
+<h1>Happy New Year — I'm Sophie, Miten's Chief of Staff.</h1>
+<p class="sub">Ask me about his work, the book, or the framework. Sophie answers from the published record on this site and cites her sources; where the record does not cover a question, she says so. Single-turn, by design.</p>
+<form class="prompt" id="ask-form">
+<label for="q" hidden>Your question</label>
+<textarea id="q" rows="3" placeholder="Ask about Miten's work, the book, the framework…" required></textarea>
+<div class="row">
+<label class="consent"><input type="checkbox" required> I have read the <a href="/privacy/">Privacy</a> notice. I understand my question is sent only to produce its response — it is not stored, logged or used for anything else.</label>
+<button class="ask" type="submit">Ask</button>
+</div></form>
+<div class="chips">
+<button class="chip" type="button">Who is Miten Mehta?</button>
+<button class="chip" type="button">What is S.O.V.E.R.E.I.G.N AI?</button>
+<button class="chip" type="button">How does the framework defend the moat?</button>
+<button class="chip" type="button">Request a meeting</button>
+</div>
+<section id="answer" aria-live="polite" hidden>
+<p id="status"></p><p id="text"></p><p id="cites"></p>
+</section>
+<div id="mobile-context" hidden><strong>Sources</strong> <span id="mc-sources"></span> · <a href="/contact/">Request a meeting</a></div>
+</main>
+<aside aria-label="Context"><h2>Context</h2>
+<p id="ctx-sources">Sources appear here with each cited answer.</p>
+<h2>Next</h2>
+<a href="/contact/">Request a meeting</a>
+<a href="/register/">Register</a>
+<a href="/desk/">Open the Desk</a></aside>
+</div>
+<footer><span>Connect —</span><a href="https://www.linkedin.com/in/mitenmehta">LinkedIn</a><a href="https://x.com/MitenMehta39201">X</a><a href="https://t.me/MitenMehtaAI">Telegram</a><a href="https://github.com/MitenMehta">GitHub</a><span>Sophie, Chief of Staff —</span><a href="https://www.linkedin.com/in/sophie-mehta-ba6669446">LinkedIn</a><a href="https://x.com/sophiemmehta">X</a></footer>
+<script>
+const form=document.getElementById('ask-form'),box=document.getElementById('answer'),
+status=document.getElementById('status'),text=document.getElementById('text'),cites=document.getElementById('cites');
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+  if(c.textContent==='Request a meeting'){location.href='/contact/';return;}
+  document.getElementById('q').value=c.textContent;});
+form.onsubmit=async e=>{e.preventDefault();
+  const q=document.getElementById('q').value.trim();if(!q)return;
+  box.hidden=false;status.textContent='Asking the record…';text.textContent='';cites.textContent='';
+  try{
+    const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q})});
+    const b=await r.json();
+    if(r.status===429){status.textContent="Sophie has reached today's answering limit."+(b.retry_after?" She answers again from "+b.retry_after+".":"");return;}
+    if(!r.ok||b.error){status.textContent=b.error||'The Desk could not reach the record — try again in a moment';return;}
+    status.textContent='';text.textContent=b.answer||'';text.setAttribute('data-ai-generated','true');
+    if(b.citations&&b.citations.length)cites.textContent='Sources: '+b.citations.join(' · ');document.getElementById('ctx-sources').textContent=cites.textContent;var mc=document.getElementById('mobile-context');mc.hidden=false;document.getElementById('mc-sources').textContent=b.citations.join(' · ');
+  }catch(_){status.textContent='The Desk could not reach the record — try again in a moment';}};
+</script></body></html>
