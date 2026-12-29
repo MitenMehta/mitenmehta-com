@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you reference the S.O.V.E.R.E.I.G.N AI framework, AI ROI calculator, or research index, please cite it as below."
+title: "mitenmehta.com — S.O.V.E.R.E.I.G.N AI Framework, AI ROI & Research Index"
+type: software
+authors:
+  - family-names: "Mehta"
+    given-names: "Miten"
+    city: "Austin"
+    region: "Texas"
+    country: "US"
+url: "https://mitenmehta.com"
+repository-code: "https://github.com/MitenMehta/mitenmehta-com"
+license: Apache-2.0
+keywords:
+  - artificial-intelligence
+  - agentic-ai
+  - ai-governance
+  - sovereign-ai
+  - enterprise-ai
+  - chief-ai-officer
+  - ai-roi
+  - private-equity
+  - venture-capital
+  - mcp
+  - open-source-ai
+  - leadership
+abstract: >-
+  Public showcase and reference architecture for mitenmehta.com — the
+  S.O.V.E.R.E.I.G.N AI governance framework, PE/VC AI ROI calculator,
+  233,000+ report AI research index, open-source AI catalog, and cited
+  public Desk authored by Chief AI Officer Miten Mehta.
