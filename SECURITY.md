@@ -1,16 +1,13 @@
-# Security Policy
+# Security policy
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
 Please report security issues privately through the contact route at
-[mitenmehta.com/connect/](https://mitenmehta.com/connect/) (Sophie, Chief of
-Staff to Miten Mehta, manages intake and routing). Do not open a public issue
-for a suspected vulnerability.
+[mitenmehta.com](https://mitenmehta.com) (Sophie, Chief of Staff, keeps the
+door). Do not open a public issue for a suspected vulnerability.
 
 ## Scope
 
-This repository is the source for the public showcase of
-[mitenmehta.com](https://mitenmehta.com) (the public `site/` tree is mirrored
-to GitHub behind a fail-closed guard). Private repositories, customer data,
-and credentials are never in scope on public mirrors because they are never
-published there.
+This repository is a public showcase mirror of mitenmehta.com (`site/` tree
+only). Product internals, customer data, and credentials are never in scope
+here because they are never in this repo.
