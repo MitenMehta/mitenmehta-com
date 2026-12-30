@@ -19,7 +19,7 @@ main{display:flex;flex-direction:column;justify-content:center;padding:2rem 0 3r
 #mobile-context{display:none}
 .avatar{width:72px;height:72px;border-radius:50%;border:2px solid var(--gold)}
 h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;margin:1rem 0 .4rem}
-.sub{color:var(--mut);margin:0 0 1.6rem}
+.proof-strip{color:var(--mut);font-size:.92rem;margin-top:1.2rem}.proof-strip a{color:var(--gold);text-decoration:none}.trust-line{color:var(--mut);font-size:.9rem}.tagline{color:var(--gold);font-weight:600;margin:.2rem 0}.sub{color:var(--mut);margin:0 0 1.6rem}
 .prompt{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1rem;backdrop-filter:blur(8px)}
 .prompt textarea{width:100%;background:transparent;border:0;color:var(--ink);font-size:16px;resize:none;outline:none;font-family:inherit}
 .prompt .row{display:flex;align-items:center;gap:.8rem;margin-top:.6rem}
@@ -32,6 +32,15 @@ h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;margin:1rem 0 .4rem}
 #status{color:var(--mut)}#cites{color:var(--gold);font-size:.9rem}
 footer{padding:1rem 1.2rem;color:var(--mut);font-size:.85rem;display:flex;flex-wrap:wrap;gap:.9rem}
 footer a{color:var(--mut)}
+</style><style>
+:root{--bg:#071426;--panel:rgba(255,255,255,.06);--line:rgba(255,255,255,.14)}
+body{background:radial-gradient(900px 500px at 50% -10%,#1d3a6e 0%,var(--bg) 60%)}
+h1{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em;line-height:1.05}
+#ask-form{background:var(--panel);border:1px solid var(--line);border-radius:1.4rem;padding:1rem;backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+#q{font-size:1.05rem;background:transparent}
+.chip{transition:transform .15s,border-color .15s}.chip:hover{transform:translateY(-1px);border-color:var(--gold)}
+#answer{background:var(--panel);border:1px solid var(--line);border-radius:1.2rem;padding:1.1rem}
+@media(prefers-reduced-motion:reduce){.chip{transition:none}}
 </style></head><body>
 <header><span class="brand">Miten Mehta</span>
 <nav aria-label="Main"><a href="/desk/">Ask</a><a href="/pillars/caio-mandate/">Work</a><a href="/books/">Library</a><a href="/events/">Events</a><a href="/connect/">Connect</a></nav></header>
@@ -46,6 +55,7 @@ footer a{color:var(--mut)}
 <main>
 <img class="avatar" src="/assets/sophie-avatar.webp" alt="Sophie, Chief of Staff">
 <h1>Happy New Year — I'm Sophie, Miten's Chief of Staff.</h1>
+<p class="tagline">Stay Cyber Safe, Stay AI Sovereign.</p>
 <p class="sub">Ask me about his work, the book, or the framework. Sophie answers from the published record on this site and cites her sources; where the record does not cover a question, she says so. Single-turn, by design.</p>
 <form class="prompt" id="ask-form">
 <label for="q" hidden>Your question</label>
@@ -64,6 +74,15 @@ footer a{color:var(--mut)}
 <p id="status"></p><p id="text"></p><p id="cites"></p>
 </section>
 <div id="mobile-context" hidden><strong>Sources</strong> <span id="mc-sources"></span> · <a href="/contact/">Request a meeting</a></div>
+<div id="followups" hidden><p class="sub">Keep going:</p><div class="chips">
+<button class="chip fu" type="button">Explain the framework in 2 minutes</button>
+<button class="chip fu" type="button">Estimate my AI ROI</button>
+<button class="chip fu" type="button">Book time with Miten</button>
+<button class="chip" id="copy-answer" type="button">Copy answer</button>
+</div></div>
+<nav class="proof-strip" aria-label="Proof">
+<a href="/books/">3 published books</a> · <a href="/ai-roi/">AI ROI calculator</a> · <a href="/ai-research/">233,000+ research reports</a> · <a href="/register/">Register for access</a>
+</nav>
 </main>
 <aside aria-label="Context"><h2>Context</h2>
 <p id="ctx-sources">Sources appear here with each cited answer.</p>
